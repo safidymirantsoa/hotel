@@ -1,0 +1,5277 @@
+{
+  "settings": {
+    "languages": [
+      "fr"
+    ],
+    "forceNER": true,
+    "tag": "nlp",
+    "threshold": 0.5,
+    "autoLoad": true,
+    "autoSave": true,
+    "modelFileName": "model.nlp",
+    "executeActionsBeforeAnswers": false,
+    "calculateSentiment": true
+  },
+  "nluManager": {
+    "settings": {
+      "tag": "nlu-manager"
+    },
+    "locales": [
+      "fr"
+    ],
+    "languageNames": {},
+    "domainManagers": {
+      "fr": {
+        "settings": {
+          "locale": "fr",
+          "trainByDomain": false,
+          "tag": "domain-manager-fr",
+          "nluByDomain": {
+            "default": {
+              "className": "NeuralNlu",
+              "settings": {}
+            }
+          },
+          "useStemDict": true
+        },
+        "stemDict": {
+          "bonjour": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "salut": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "hello": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "hey": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "ca,va": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "coucou": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "hi": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "s,up,what": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "ca,roul": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "comment,tu,vas": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "bien,tu,vas": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "bien,esper,j,que,tu,vas": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "ca,comment,va": {
+            "intent": "greetings.hello",
+            "domain": "default"
+          },
+          "au,revoir": {
+            "intent": "goodbye.bye",
+            "domain": "default"
+          },
+          "bye": {
+            "intent": "goodbye.bye",
+            "domain": "default"
+          },
+          "a,bientot": {
+            "intent": "goodbye.bye",
+            "domain": "default"
+          },
+          "se,you": {
+            "intent": "goodbye.bye",
+            "domain": "default"
+          },
+          "a,la,prochain": {
+            "intent": "goodbye.bye",
+            "domain": "default"
+          },
+          "aid": {
+            "intent": "help.ask",
+            "domain": "default"
+          },
+          "ca,comment,march": {
+            "intent": "help.ask",
+            "domain": "default"
+          },
+          "ai,aid,besoin,d,j": {
+            "intent": "help.ask",
+            "domain": "default"
+          },
+          "aide-moi": {
+            "intent": "help.ask",
+            "domain": "default"
+          },
+          "aid,m,peux-tu": {
+            "intent": "help.ask",
+            "domain": "default"
+          },
+          "ai,besoin,coup,d,de,j,main,un": {
+            "intent": "help.ask",
+            "domain": "default"
+          },
+          "coup,de,main,ne,pas,refus,ser,un": {
+            "intent": "help.ask",
+            "domain": "default"
+          },
+          "comment,fair,locat,une": {
+            "intent": "location.ask",
+            "domain": "default"
+          },
+          "chambr,je,lou,une,veux": {
+            "intent": "rent.ask",
+            "domain": "default"
+          },
+          "comment,la,locat,pass,se": {
+            "intent": "location.ask",
+            "domain": "default"
+          },
+          "chambr,de,je,locat,prendr,une,veux": {
+            "intent": "location.ask",
+            "domain": "default"
+          },
+          "chambr,comment,je,lou,m,pour,prend,une,y": {
+            "intent": "location.ask",
+            "domain": "default"
+          },
+          "chambr,comment,fair,lou,pour,une": {
+            "intent": "rent.ask",
+            "domain": "default"
+          },
+          "c,chambr,comment,dan,de,dis-moi,est,fair,hotel,l,locat,une": {
+            "intent": "location.ask",
+            "domain": "default"
+          },
+          "confirm,ma,reserv": {
+            "intent": "reservation.confirm",
+            "domain": "default"
+          },
+          "confirm,je,veux": {
+            "intent": "reservation.confirm",
+            "domain": "default"
+          },
+          "confirm,de,reserv": {
+            "intent": "reservation.confirm",
+            "domain": "default"
+          },
+          "comment,decrirais-tu,hotel,l": {
+            "intent": "place.ask",
+            "domain": "default"
+          },
+          "comment,est,hotel,l": {
+            "intent": "place.ask",
+            "domain": "default"
+          },
+          "de,detail,donne-moi,hotel,l,sur": {
+            "intent": "place.ask",
+            "domain": "default"
+          },
+          "de,hotel,l,parle-moi": {
+            "intent": "place.ask",
+            "domain": "default"
+          },
+          "dir,est-ce,hotel,l,me,peux,qu,que,sur,tu": {
+            "intent": "place.ask",
+            "domain": "default"
+          },
+          "caracterist,de,hotel,l,le,quel,sont": {
+            "intent": "place.ask",
+            "domain": "default"
+          },
+          "cet,est-ce,hotel,qu,qui,rend,special": {
+            "intent": "place.ask",
+            "domain": "default"
+          },
+          "decr,en,hotel,l,mot,quelqu": {
+            "intent": "place.ask",
+            "domain": "default"
+          },
+          "%chambre%,chambr,de,detail,la,le,quel,sont": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "%chambre%,chambr,de,detail,la": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "%chambre%,chambr,inform,la,sur": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "%chambre%,chambr,detail,la,pour": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "%chambre%,chammbr,de,detail,je,la,plus,sur,veux": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "chambr,detaille-moi,la": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "chambr,decr,en,la,mot,quelqu": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "%chambre%,as-tu,chambr,de,inform,la,sur": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "%chambre%,chambr,de,la,parle-moi": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "%chambre%,caracterist,chambr,de,la,le,quel,sont": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "%chambre%,chambr,comment,est,la": {
+            "intent": "room.details",
+            "domain": "default"
+          },
+          "chambr,de,hotel,le,quel,sont,votr": {
+            "intent": "room.ask",
+            "domain": "default"
+          },
+          "chambr,vos": {
+            "intent": "room.ask",
+            "domain": "default"
+          },
+          "chambr,de,detail": {
+            "intent": "room.ask",
+            "domain": "default"
+          },
+          "chambr,concern,vos": {
+            "intent": "room.ask",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,au,chambr,du,pour,reserv": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%nomclient%,chambr,compt,de,je,la,le,pour,reserv,voudr": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,au,chambr,de,la,nom,pour,reserv": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "%chambre%,%nomclient%,chambr,fair,pour,reserv,une": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,au,chambr,du,reserv": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,au,chambr,de,du,la,nom,reserv": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,a,chambr,du,la,pour,reserv": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,a,au,chambr,de,du,je,la,nom,pour,reserv,une,voudr": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,a,au,chambr,de,du,la,nom,pour,reserv,une": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,a,chambr,du,je,la,pour,reserv,veux": {
+            "intent": "reservation.create",
+            "domain": "default"
+          },
+          "chambr,comment,lou,une": {
+            "intent": "rent.ask",
+            "domain": "default"
+          },
+          "chambr,comment,d,la,locat,pass,se,une": {
+            "intent": "rent.ask",
+            "domain": "default"
+          },
+          "chambr,d,etap,la,le,locat,pour,quel,sont,une": {
+            "intent": "rent.ask",
+            "domain": "default"
+          },
+          "chambr,en,je,locat,prendr,une,veux": {
+            "intent": "rent.ask",
+            "domain": "default"
+          },
+          "chambr,comment,dan,hotel,lou,une,votr": {
+            "intent": "rent.ask",
+            "domain": "default"
+          },
+          "chambr,comment,lou,pour,proced,une": {
+            "intent": "rent.ask",
+            "domain": "default"
+          },
+          "chambr,condit,le,lou,pour,quel,sont,une": {
+            "intent": "rent.ask",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,a,chambr,de,je,la,lou,pour,veux": {
+            "intent": "rent.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,au,chambr,du,la,lou,pour": {
+            "intent": "rent.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,au,chambr,de,du,la,locat,pour": {
+            "intent": "rent.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,au,chambr,compt,de,du,je,la,le,lou,pour,veux": {
+            "intent": "rent.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,%nomclient%,au,chambr,compt,de,du,la,le,locat,pour": {
+            "intent": "rent.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,au,chambr,du,je,la,lou,veux": {
+            "intent": "rent.create",
+            "domain": "default"
+          },
+          "%chambre%,%datedebut%,%datefin%,au,chambr,du,la,lou": {
+            "intent": "rent.create",
+            "domain": "default"
+          },
+          "%chambre%,chambr,de,la,locat": {
+            "intent": "rent.create",
+            "domain": "default"
+          },
+          "%nomclient%,client,donne-moi,du,inform,le": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%nomclient%,client,du,inform": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%nomclient%,client,detail,du": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%nomclient%,client,concern,inform,le": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%nomclient%,client,concern,detail,le": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%nomclient%,client,inform,le,sur": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%nomclient%,concern,detail": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%nomclient%,de,donne_moi,infos,sur": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%nomclient%,inform,sur": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%nomclient%,a,de,propos": {
+            "intent": "client.ask",
+            "domain": "default"
+          },
+          "%chambre%,chambr,la,le,pour,quel,reserv,sont": {
+            "intent": "reservation.list",
+            "domain": "default"
+          },
+          "%chambre%,chambr,de,la,le,reserv": {
+            "intent": "reservation.list",
+            "domain": "default"
+          },
+          "%chambre%,actuel,chambr,la,pour,reserv": {
+            "intent": "reservation.list",
+            "domain": "default"
+          },
+          "%chambre%,chambr,cour,en,la,le,pour,quel,reserv,sont": {
+            "intent": "reservation.list",
+            "domain": "default"
+          },
+          "depens,nos,quel,sont": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "depens,montre-moi,nos": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "avons-nous,depens,mont,quel": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "avons-nous,budget,comment,depens,le": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "comment,depens,nos,pass,se": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "a,budget,comment,depens,ete,le": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "budget,comment,le,se,situ": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "budget,de,il,le,notr,plait,realis,s,vous": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "budget,du,le,quel,realis,sont": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "budget,depens,du,le,quel,sont": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "budget,comment,le,realis,se,situ,sur": {
+            "intent": "realisation.ask",
+            "domain": "default"
+          },
+          "a,aller,est,hotel,itinerair,l,pour,quel": {
+            "intent": "itinerary.ask",
+            "domain": "default"
+          },
+          "a,comment,hotel,l,rendr,se": {
+            "intent": "itinerary.ask",
+            "domain": "default"
+          },
+          "donne-moi,hotel,itinerair,l,ver": {
+            "intent": "itinerary.ask",
+            "domain": "default"
+          },
+          "a,aller,comment,hotel,l": {
+            "intent": "itinerary.ask",
+            "domain": "default"
+          },
+          "a,aller,chemin,hotel,l,pour,prendr,quel": {
+            "intent": "itinerary.ask",
+            "domain": "default"
+          },
+          "chemin,hotel,l,le,montre-moi,ver": {
+            "intent": "itinerary.ask",
+            "domain": "default"
+          },
+          "a,arriv,comment,hotel,l": {
+            "intent": "itinerary.ask",
+            "domain": "default"
+          },
+          "fait-il,quel,temp": {
+            "intent": "weather.ask",
+            "domain": "default"
+          },
+          "beau,fait,il": {
+            "intent": "weather.ask",
+            "domain": "default"
+          },
+          "donne-moi,la,meteo": {
+            "intent": "weather.ask",
+            "domain": "default"
+          }
+        },
+        "intentDict": {
+          "greetings.hello": "default",
+          "goodbye.bye": "default",
+          "help.ask": "default",
+          "location.ask": "default",
+          "reservation.confirm": "default",
+          "place.ask": "default",
+          "room.details": "default",
+          "room.ask": "default",
+          "reservation.create": "default",
+          "rent.ask": "default",
+          "rent.create": "default",
+          "client.ask": "default",
+          "reservation.list": "default",
+          "realisation.ask": "default",
+          "itinerary.ask": "default",
+          "weather.ask": "default"
+        },
+        "sentences": [
+          {
+            "domain": "default",
+            "utterance": "bonjour",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "salut",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "hello",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "hey",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "ça va?",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "coucou",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "hi",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "what's up",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "ça roule?",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment tu vas?",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "tu vas bien?",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "J'espère que tu vas bien",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment ça va?",
+            "intent": "greetings.hello"
+          },
+          {
+            "domain": "default",
+            "utterance": "au revoir",
+            "intent": "goodbye.bye"
+          },
+          {
+            "domain": "default",
+            "utterance": "bye",
+            "intent": "goodbye.bye"
+          },
+          {
+            "domain": "default",
+            "utterance": "à bientôt",
+            "intent": "goodbye.bye"
+          },
+          {
+            "domain": "default",
+            "utterance": "see you",
+            "intent": "goodbye.bye"
+          },
+          {
+            "domain": "default",
+            "utterance": "à la prochaine",
+            "intent": "goodbye.bye"
+          },
+          {
+            "domain": "default",
+            "utterance": "aide",
+            "intent": "help.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment ça marche ?",
+            "intent": "help.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "j'ai besoin d'aide",
+            "intent": "help.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "aide-moi",
+            "intent": "help.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "peux-tu m'aider ?",
+            "intent": "help.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "j'ai besoin d'un coup de main",
+            "intent": "help.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "un coup de main ne serait pas de refus",
+            "intent": "help.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "Comment faire une location ?",
+            "intent": "location.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux louer une chambre",
+            "intent": "location.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment se passe la location",
+            "intent": "location.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux prendre une chambre de location",
+            "intent": "location.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment je m'y prends pour louer une chambre",
+            "intent": "location.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment faire pour louer une chambre?",
+            "intent": "location.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "dis-moi c'est comment de faire une location de chambres dans l'hotel",
+            "intent": "location.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "confirmer ma réservation",
+            "intent": "reservation.confirm"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux confirmer",
+            "intent": "reservation.confirm"
+          },
+          {
+            "domain": "default",
+            "utterance": "confirmation de réservation",
+            "intent": "reservation.confirm"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment décrirais-tu l'hotel",
+            "intent": "place.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment est l'hotel?",
+            "intent": "place.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "donne-moi des détails sur l'hotel",
+            "intent": "place.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "parle-moi de l'hotel",
+            "intent": "place.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "qu'est-ce que tu peux me dire sur l'hotel",
+            "intent": "place.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment est l'hotel?",
+            "intent": "place.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quelles sont les caractéristiques de l'hotel?",
+            "intent": "place.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "qu'est-ce qui rend cet hotel spécial?",
+            "intent": "place.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "décris l'hotel en quelques mots",
+            "intent": "place.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quels sont les détails de la chambre %chambre% ?",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "détails de la chambre %chambre%",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "informations sur la chambre %chambre%",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "détails pour la chambre %chambre%",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux plus de détails sur la chammbre %chambre%",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "détaille-moi la chambre ",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "décris la chambre en quelques mots",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "as-tu des informations sur la chambre %chambre%?",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "parle-moi de la chambre %chambre%",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "quelles sont les caractéristiques de la chambre %chambre% ?",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment est la chambre %chambre%?",
+            "intent": "room.details"
+          },
+          {
+            "domain": "default",
+            "utterance": "quels sont les chambres de votre hotel?",
+            "intent": "room.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "vos chambres ?",
+            "intent": "room.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "détails des chambres",
+            "intent": "room.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "concernant vos chambres",
+            "intent": "room.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "réservation chambre %chambre% du %dateDebut% au %dateFin% pour %nomClient%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "je voudrais réserver la chambre %chambre% pour le %dateDebut% pour le compte de %nomClient%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "réservation au nom de %nomClient% pour la chambre %chambre% %dateDebut% %dateFin%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "faire une réservation chambre %chambre% pour %nomClient%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "réserver du %dateDebut% au %dateFin% chambre %chambre%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "réserver au nom de %nomClient% la chambre %chambre% du %dateDebut% au %dateFin%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "réserver pour %nomClient% chambre %chambre% du %dateDebut% au %dateFin%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "réserver la chambre %chambre% du %dateDebut% à %dateFin% pour %nomClient%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "je voudrais réserver une chambre au nom de %nomClient% pour la chambre %chambre% du %dateDebut% à %dateFin%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "réserver une chambre au nom de %nomClient% pour la chambre %chambre% du %dateDebut% à %dateFin%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux réserver la chambre %chambre% du %dateDebut% à %dateFin% pour %nomClient%",
+            "intent": "reservation.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment louer une chambre ?",
+            "intent": "rent.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux louer une chambre",
+            "intent": "rent.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment se passe la location d'une chambre ?",
+            "intent": "rent.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quelles sont les étapes pour la location d'une chambre?",
+            "intent": "rent.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment faire pour louer une chambre ?",
+            "intent": "rent.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux prendre une chambre en location",
+            "intent": "rent.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment louer une chambre dans votre hôtel ?",
+            "intent": "rent.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment procéder pour louer une chambre ?",
+            "intent": "rent.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quelles sont les conditions pour louer une chambre ?",
+            "intent": "rent.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "Je veux louer la chambre %chambre%  de %dateDebut% à %dateFin% pour %nomClient%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "louer la chambre %chambre% du %dateDebut% au %dateFin% pour %nomClient%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "location de la chambre %chambre% du %dateDebut% au %dateFin% pour %nomClient%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux louer la chambre %chambre% pour le compte de %nomClient% du %dateDebut% au %dateFin%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "louer la chambre %chambre% pour %nomClient% du %dateDebut% au %dateFin%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "location de la chambre %chambre% pour le compte de %nomClient% du %dateDebut% au %dateFin%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux louer la chambre %chambre% du %dateDebut% au %dateFin% pour le compte de %nomClient%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "location de la chambre %chambre% du %dateDebut% au %dateFin% pour le compte de %nomClient%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "je veux louer la chambre %chambre% du %dateDebut% au %dateFin%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "louer la chambre %chambre% du %dateDebut% au %dateFin%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "location de la chambre %chambre%",
+            "intent": "rent.create"
+          },
+          {
+            "domain": "default",
+            "utterance": "Donne-moi les informations du client %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "informations du client %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "détails du client %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "informations concernant le client %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "détails concernant le client %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "informations sur le client %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "détails concernant %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "donne_moi des infos sur %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "informations sur %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "détails concernant %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "à propos de %nomClient%",
+            "intent": "client.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quelles sont les réservations pour la chambre %chambre% ?",
+            "intent": "reservation.list"
+          },
+          {
+            "domain": "default",
+            "utterance": "les réservations de la chambre %chambre%",
+            "intent": "reservation.list"
+          },
+          {
+            "domain": "default",
+            "utterance": "réservations actuelles pour la chambre %chambre%",
+            "intent": "reservation.list"
+          },
+          {
+            "domain": "default",
+            "utterance": "quelles sont les réservations en cours pour la chambre %chambre%?",
+            "intent": "reservation.list"
+          },
+          {
+            "domain": "default",
+            "utterance": "quelles sont nos dépenses?",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "montre-moi nos dépenses",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quel montant avons-nous dépensé",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment avons-nous dépensé le budget",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment se passe nos dépenses",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "le budget a été dépensé comment",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment se situe le budget",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "les réalisations de notre budget s'il vous plait",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quelles sont les réalisations du budget",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quelles sont les dépenses du budget",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment se situe le budget sur les réalisations",
+            "intent": "realisation.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quel est l'itinéraire pour aller à l'hôtel ?",
+            "intent": "itinerary.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment se rendre à l'hôtel ?",
+            "intent": "itinerary.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "donne-moi l'itinéraire vers l'hôtel",
+            "intent": "itinerary.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment aller à l'hôtel ?",
+            "intent": "itinerary.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quel chemin prendre pour aller à l'hôtel ?",
+            "intent": "itinerary.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "montre-moi le chemin vers l'hôtel",
+            "intent": "itinerary.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "comment arriver à l'hôtel ?",
+            "intent": "itinerary.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "quel temps fait-il",
+            "intent": "weather.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "il fait beau ?",
+            "intent": "weather.ask"
+          },
+          {
+            "domain": "default",
+            "utterance": "donne-moi la météo",
+            "intent": "weather.ask"
+          }
+        ],
+        "domains": {
+          "master_domain": {
+            "settings": {
+              "locale": "fr",
+              "tag": "nlu-fr",
+              "keepStopwords": true,
+              "nonefeatureValue": 1,
+              "nonedeltaMultiplier": 1.2,
+              "spellCheck": false,
+              "spellCheckDistance": 1,
+              "filterZeros": true,
+              "log": true
+            },
+            "features": {
+              "bonjour": 1,
+              "salut": 1,
+              "hello": 1,
+              "hey": 1,
+              "ca": 1,
+              "va": 1,
+              "coucou": 1,
+              "hi": 1,
+              "what": 1,
+              "s": 1,
+              "up": 1,
+              "roul": 1,
+              "comment": 1,
+              "tu": 1,
+              "vas": 1,
+              "bien": 1,
+              "j": 1,
+              "esper": 1,
+              "que": 1,
+              "au": 1,
+              "revoir": 1,
+              "bye": 1,
+              "a": 1,
+              "bientot": 1,
+              "se": 1,
+              "you": 1,
+              "la": 1,
+              "prochain": 1,
+              "aid": 1,
+              "march": 1,
+              "ai": 1,
+              "besoin": 1,
+              "d": 1,
+              "aide-moi": 1,
+              "peux-tu": 1,
+              "m": 1,
+              "un": 1,
+              "coup": 1,
+              "de": 1,
+              "main": 1,
+              "ne": 1,
+              "ser": 1,
+              "pas": 1,
+              "refus": 1,
+              "fair": 1,
+              "une": 1,
+              "locat": 1,
+              "je": 1,
+              "veux": 1,
+              "lou": 1,
+              "chambr": 1,
+              "pass": 1,
+              "prendr": 1,
+              "y": 1,
+              "prend": 1,
+              "pour": 1,
+              "dis-moi": 1,
+              "c": 1,
+              "est": 1,
+              "dan": 1,
+              "l": 1,
+              "hotel": 1,
+              "confirm": 1,
+              "ma": 1,
+              "reserv": 1,
+              "decrirais-tu": 1,
+              "donne-moi": 1,
+              "detail": 1,
+              "sur": 1,
+              "parle-moi": 1,
+              "qu": 1,
+              "est-ce": 1,
+              "peux": 1,
+              "me": 1,
+              "dir": 1,
+              "quel": 1,
+              "sont": 1,
+              "le": 1,
+              "caracterist": 1,
+              "qui": 1,
+              "rend": 1,
+              "cet": 1,
+              "special": 1,
+              "decr": 1,
+              "en": 1,
+              "quelqu": 1,
+              "mot": 1,
+              "%chambre%": 1,
+              "inform": 1,
+              "plus": 1,
+              "chammbr": 1,
+              "detaille-moi": 1,
+              "as-tu": 1,
+              "votr": 1,
+              "vos": 1,
+              "concern": 1,
+              "du": 1,
+              "%datedebut%": 1,
+              "%datefin%": 1,
+              "%nomclient%": 1,
+              "voudr": 1,
+              "compt": 1,
+              "nom": 1,
+              "etap": 1,
+              "proced": 1,
+              "condit": 1,
+              "client": 1,
+              "donne_moi": 1,
+              "infos": 1,
+              "propos": 1,
+              "actuel": 1,
+              "cour": 1,
+              "nos": 1,
+              "depens": 1,
+              "montre-moi": 1,
+              "mont": 1,
+              "avons-nous": 1,
+              "budget": 1,
+              "ete": 1,
+              "situ": 1,
+              "realis": 1,
+              "notr": 1,
+              "il": 1,
+              "vous": 1,
+              "plait": 1,
+              "itinerair": 1,
+              "aller": 1,
+              "rendr": 1,
+              "ver": 1,
+              "chemin": 1,
+              "arriv": 1,
+              "temp": 1,
+              "fait-il": 1,
+              "fait": 1,
+              "beau": 1,
+              "meteo": 1
+            },
+            "intents": {
+              "greetings.hello": 1,
+              "goodbye.bye": 1,
+              "help.ask": 1,
+              "location.ask": 1,
+              "reservation.confirm": 1,
+              "place.ask": 1,
+              "room.details": 1,
+              "room.ask": 1,
+              "reservation.create": 1,
+              "rent.ask": 1,
+              "rent.create": 1,
+              "client.ask": 1,
+              "reservation.list": 1,
+              "realisation.ask": 1,
+              "itinerary.ask": 1,
+              "weather.ask": 1
+            },
+            "intentFeatures": {
+              "greetings.hello": {
+                "bonjour": 1,
+                "salut": 1,
+                "hello": 1,
+                "hey": 1,
+                "ca": 1,
+                "va": 1,
+                "coucou": 1,
+                "hi": 1,
+                "what": 1,
+                "s": 1,
+                "up": 1,
+                "roul": 1,
+                "comment": 1,
+                "tu": 1,
+                "vas": 1,
+                "bien": 1,
+                "j": 1,
+                "esper": 1,
+                "que": 1
+              },
+              "goodbye.bye": {
+                "au": 1,
+                "revoir": 1,
+                "bye": 1,
+                "a": 1,
+                "bientot": 1,
+                "se": 1,
+                "you": 1,
+                "la": 1,
+                "prochain": 1
+              },
+              "help.ask": {
+                "aid": 1,
+                "comment": 1,
+                "ca": 1,
+                "march": 1,
+                "j": 1,
+                "ai": 1,
+                "besoin": 1,
+                "d": 1,
+                "aide-moi": 1,
+                "peux-tu": 1,
+                "m": 1,
+                "un": 1,
+                "coup": 1,
+                "de": 1,
+                "main": 1,
+                "ne": 1,
+                "ser": 1,
+                "pas": 1,
+                "refus": 1
+              },
+              "location.ask": {
+                "comment": 1,
+                "fair": 1,
+                "une": 1,
+                "locat": 1,
+                "je": 1,
+                "veux": 1,
+                "lou": 1,
+                "chambr": 1,
+                "se": 1,
+                "pass": 1,
+                "la": 1,
+                "prendr": 1,
+                "de": 1,
+                "m": 1,
+                "y": 1,
+                "prend": 1,
+                "pour": 1,
+                "dis-moi": 1,
+                "c": 1,
+                "est": 1,
+                "dan": 1,
+                "l": 1,
+                "hotel": 1
+              },
+              "reservation.confirm": {
+                "confirm": 1,
+                "ma": 1,
+                "reserv": 1,
+                "je": 1,
+                "veux": 1,
+                "de": 1
+              },
+              "place.ask": {
+                "comment": 1,
+                "decrirais-tu": 1,
+                "l": 1,
+                "hotel": 1,
+                "est": 1,
+                "donne-moi": 1,
+                "de": 1,
+                "detail": 1,
+                "sur": 1,
+                "parle-moi": 1,
+                "qu": 1,
+                "est-ce": 1,
+                "que": 1,
+                "tu": 1,
+                "peux": 1,
+                "me": 1,
+                "dir": 1,
+                "quel": 1,
+                "sont": 1,
+                "le": 1,
+                "caracterist": 1,
+                "qui": 1,
+                "rend": 1,
+                "cet": 1,
+                "special": 1,
+                "decr": 1,
+                "en": 1,
+                "quelqu": 1,
+                "mot": 1
+              },
+              "room.details": {
+                "quel": 1,
+                "sont": 1,
+                "le": 1,
+                "detail": 1,
+                "de": 1,
+                "la": 1,
+                "chambr": 1,
+                "%chambre%": 1,
+                "inform": 1,
+                "sur": 1,
+                "pour": 1,
+                "je": 1,
+                "veux": 1,
+                "plus": 1,
+                "chammbr": 1,
+                "detaille-moi": 1,
+                "decr": 1,
+                "en": 1,
+                "quelqu": 1,
+                "mot": 1,
+                "as-tu": 1,
+                "parle-moi": 1,
+                "caracterist": 1,
+                "comment": 1,
+                "est": 1
+              },
+              "room.ask": {
+                "quel": 1,
+                "sont": 1,
+                "le": 1,
+                "chambr": 1,
+                "de": 1,
+                "votr": 1,
+                "hotel": 1,
+                "vos": 1,
+                "detail": 1,
+                "concern": 1
+              },
+              "reservation.create": {
+                "reserv": 1,
+                "chambr": 1,
+                "%chambre%": 1,
+                "du": 1,
+                "%datedebut%": 1,
+                "au": 1,
+                "%datefin%": 1,
+                "pour": 1,
+                "%nomclient%": 1,
+                "je": 1,
+                "voudr": 1,
+                "la": 1,
+                "le": 1,
+                "compt": 1,
+                "de": 1,
+                "nom": 1,
+                "fair": 1,
+                "une": 1,
+                "a": 1,
+                "veux": 1
+              },
+              "rent.ask": {
+                "comment": 1,
+                "lou": 1,
+                "une": 1,
+                "chambr": 1,
+                "je": 1,
+                "veux": 1,
+                "se": 1,
+                "pass": 1,
+                "la": 1,
+                "locat": 1,
+                "d": 1,
+                "quel": 1,
+                "sont": 1,
+                "le": 1,
+                "etap": 1,
+                "pour": 1,
+                "fair": 1,
+                "prendr": 1,
+                "en": 1,
+                "dan": 1,
+                "votr": 1,
+                "hotel": 1,
+                "proced": 1,
+                "condit": 1
+              },
+              "rent.create": {
+                "je": 1,
+                "veux": 1,
+                "lou": 1,
+                "la": 1,
+                "chambr": 1,
+                "%chambre%": 1,
+                "de": 1,
+                "%datedebut%": 1,
+                "a": 1,
+                "%datefin%": 1,
+                "pour": 1,
+                "%nomclient%": 1,
+                "du": 1,
+                "au": 1,
+                "locat": 1,
+                "le": 1,
+                "compt": 1
+              },
+              "client.ask": {
+                "donne-moi": 1,
+                "le": 1,
+                "inform": 1,
+                "du": 1,
+                "client": 1,
+                "%nomclient%": 1,
+                "detail": 1,
+                "concern": 1,
+                "sur": 1,
+                "donne_moi": 1,
+                "de": 1,
+                "infos": 1,
+                "a": 1,
+                "propos": 1
+              },
+              "reservation.list": {
+                "quel": 1,
+                "sont": 1,
+                "le": 1,
+                "reserv": 1,
+                "pour": 1,
+                "la": 1,
+                "chambr": 1,
+                "%chambre%": 1,
+                "de": 1,
+                "actuel": 1,
+                "en": 1,
+                "cour": 1
+              },
+              "realisation.ask": {
+                "quel": 1,
+                "sont": 1,
+                "nos": 1,
+                "depens": 1,
+                "montre-moi": 1,
+                "mont": 1,
+                "avons-nous": 1,
+                "comment": 1,
+                "le": 1,
+                "budget": 1,
+                "se": 1,
+                "pass": 1,
+                "a": 1,
+                "ete": 1,
+                "situ": 1,
+                "realis": 1,
+                "de": 1,
+                "notr": 1,
+                "s": 1,
+                "il": 1,
+                "vous": 1,
+                "plait": 1,
+                "du": 1,
+                "sur": 1
+              },
+              "itinerary.ask": {
+                "quel": 1,
+                "est": 1,
+                "l": 1,
+                "itinerair": 1,
+                "pour": 1,
+                "aller": 1,
+                "a": 1,
+                "hotel": 1,
+                "comment": 1,
+                "se": 1,
+                "rendr": 1,
+                "donne-moi": 1,
+                "ver": 1,
+                "chemin": 1,
+                "prendr": 1,
+                "montre-moi": 1,
+                "le": 1,
+                "arriv": 1
+              },
+              "weather.ask": {
+                "quel": 1,
+                "temp": 1,
+                "fait-il": 1,
+                "il": 1,
+                "fait": 1,
+                "beau": 1,
+                "donne-moi": 1,
+                "la": 1,
+                "meteo": 1
+              }
+            },
+            "featuresToIntent": {
+              "bonjour": [
+                "greetings.hello"
+              ],
+              "salut": [
+                "greetings.hello"
+              ],
+              "hello": [
+                "greetings.hello"
+              ],
+              "hey": [
+                "greetings.hello"
+              ],
+              "ca": [
+                "greetings.hello",
+                "help.ask"
+              ],
+              "va": [
+                "greetings.hello"
+              ],
+              "coucou": [
+                "greetings.hello"
+              ],
+              "hi": [
+                "greetings.hello"
+              ],
+              "what": [
+                "greetings.hello"
+              ],
+              "s": [
+                "greetings.hello",
+                "realisation.ask"
+              ],
+              "up": [
+                "greetings.hello"
+              ],
+              "roul": [
+                "greetings.hello"
+              ],
+              "comment": [
+                "greetings.hello",
+                "help.ask",
+                "location.ask",
+                "place.ask",
+                "room.details",
+                "rent.ask",
+                "realisation.ask",
+                "itinerary.ask"
+              ],
+              "tu": [
+                "greetings.hello",
+                "place.ask"
+              ],
+              "vas": [
+                "greetings.hello"
+              ],
+              "bien": [
+                "greetings.hello"
+              ],
+              "j": [
+                "greetings.hello",
+                "help.ask"
+              ],
+              "esper": [
+                "greetings.hello"
+              ],
+              "que": [
+                "greetings.hello",
+                "place.ask"
+              ],
+              "au": [
+                "goodbye.bye",
+                "reservation.create",
+                "rent.create"
+              ],
+              "revoir": [
+                "goodbye.bye"
+              ],
+              "bye": [
+                "goodbye.bye"
+              ],
+              "a": [
+                "goodbye.bye",
+                "reservation.create",
+                "rent.create",
+                "client.ask",
+                "realisation.ask",
+                "itinerary.ask"
+              ],
+              "bientot": [
+                "goodbye.bye"
+              ],
+              "se": [
+                "goodbye.bye",
+                "location.ask",
+                "rent.ask",
+                "realisation.ask",
+                "itinerary.ask"
+              ],
+              "you": [
+                "goodbye.bye"
+              ],
+              "la": [
+                "goodbye.bye",
+                "location.ask",
+                "room.details",
+                "reservation.create",
+                "rent.ask",
+                "rent.create",
+                "reservation.list",
+                "weather.ask"
+              ],
+              "prochain": [
+                "goodbye.bye"
+              ],
+              "aid": [
+                "help.ask"
+              ],
+              "march": [
+                "help.ask"
+              ],
+              "ai": [
+                "help.ask"
+              ],
+              "besoin": [
+                "help.ask"
+              ],
+              "d": [
+                "help.ask",
+                "rent.ask"
+              ],
+              "aide-moi": [
+                "help.ask"
+              ],
+              "peux-tu": [
+                "help.ask"
+              ],
+              "m": [
+                "help.ask",
+                "location.ask"
+              ],
+              "un": [
+                "help.ask"
+              ],
+              "coup": [
+                "help.ask"
+              ],
+              "de": [
+                "help.ask",
+                "location.ask",
+                "reservation.confirm",
+                "place.ask",
+                "room.details",
+                "room.ask",
+                "reservation.create",
+                "rent.create",
+                "client.ask",
+                "reservation.list",
+                "realisation.ask"
+              ],
+              "main": [
+                "help.ask"
+              ],
+              "ne": [
+                "help.ask"
+              ],
+              "ser": [
+                "help.ask"
+              ],
+              "pas": [
+                "help.ask"
+              ],
+              "refus": [
+                "help.ask"
+              ],
+              "fair": [
+                "location.ask",
+                "reservation.create",
+                "rent.ask"
+              ],
+              "une": [
+                "location.ask",
+                "reservation.create",
+                "rent.ask"
+              ],
+              "locat": [
+                "location.ask",
+                "rent.ask",
+                "rent.create"
+              ],
+              "je": [
+                "location.ask",
+                "reservation.confirm",
+                "room.details",
+                "reservation.create",
+                "rent.ask",
+                "rent.create"
+              ],
+              "veux": [
+                "location.ask",
+                "reservation.confirm",
+                "room.details",
+                "reservation.create",
+                "rent.ask",
+                "rent.create"
+              ],
+              "lou": [
+                "location.ask",
+                "rent.ask",
+                "rent.create"
+              ],
+              "chambr": [
+                "location.ask",
+                "room.details",
+                "room.ask",
+                "reservation.create",
+                "rent.ask",
+                "rent.create",
+                "reservation.list"
+              ],
+              "pass": [
+                "location.ask",
+                "rent.ask",
+                "realisation.ask"
+              ],
+              "prendr": [
+                "location.ask",
+                "rent.ask",
+                "itinerary.ask"
+              ],
+              "y": [
+                "location.ask"
+              ],
+              "prend": [
+                "location.ask"
+              ],
+              "pour": [
+                "location.ask",
+                "room.details",
+                "reservation.create",
+                "rent.ask",
+                "rent.create",
+                "reservation.list",
+                "itinerary.ask"
+              ],
+              "dis-moi": [
+                "location.ask"
+              ],
+              "c": [
+                "location.ask"
+              ],
+              "est": [
+                "location.ask",
+                "place.ask",
+                "room.details",
+                "itinerary.ask"
+              ],
+              "dan": [
+                "location.ask",
+                "rent.ask"
+              ],
+              "l": [
+                "location.ask",
+                "place.ask",
+                "itinerary.ask"
+              ],
+              "hotel": [
+                "location.ask",
+                "place.ask",
+                "room.ask",
+                "rent.ask",
+                "itinerary.ask"
+              ],
+              "confirm": [
+                "reservation.confirm"
+              ],
+              "ma": [
+                "reservation.confirm"
+              ],
+              "reserv": [
+                "reservation.confirm",
+                "reservation.create",
+                "reservation.list"
+              ],
+              "decrirais-tu": [
+                "place.ask"
+              ],
+              "donne-moi": [
+                "place.ask",
+                "client.ask",
+                "itinerary.ask",
+                "weather.ask"
+              ],
+              "detail": [
+                "place.ask",
+                "room.details",
+                "room.ask",
+                "client.ask"
+              ],
+              "sur": [
+                "place.ask",
+                "room.details",
+                "client.ask",
+                "realisation.ask"
+              ],
+              "parle-moi": [
+                "place.ask",
+                "room.details"
+              ],
+              "qu": [
+                "place.ask"
+              ],
+              "est-ce": [
+                "place.ask"
+              ],
+              "peux": [
+                "place.ask"
+              ],
+              "me": [
+                "place.ask"
+              ],
+              "dir": [
+                "place.ask"
+              ],
+              "quel": [
+                "place.ask",
+                "room.details",
+                "room.ask",
+                "rent.ask",
+                "reservation.list",
+                "realisation.ask",
+                "itinerary.ask",
+                "weather.ask"
+              ],
+              "sont": [
+                "place.ask",
+                "room.details",
+                "room.ask",
+                "rent.ask",
+                "reservation.list",
+                "realisation.ask"
+              ],
+              "le": [
+                "place.ask",
+                "room.details",
+                "room.ask",
+                "reservation.create",
+                "rent.ask",
+                "rent.create",
+                "client.ask",
+                "reservation.list",
+                "realisation.ask",
+                "itinerary.ask"
+              ],
+              "caracterist": [
+                "place.ask",
+                "room.details"
+              ],
+              "qui": [
+                "place.ask"
+              ],
+              "rend": [
+                "place.ask"
+              ],
+              "cet": [
+                "place.ask"
+              ],
+              "special": [
+                "place.ask"
+              ],
+              "decr": [
+                "place.ask",
+                "room.details"
+              ],
+              "en": [
+                "place.ask",
+                "room.details",
+                "rent.ask",
+                "reservation.list"
+              ],
+              "quelqu": [
+                "place.ask",
+                "room.details"
+              ],
+              "mot": [
+                "place.ask",
+                "room.details"
+              ],
+              "%chambre%": [
+                "room.details",
+                "reservation.create",
+                "rent.create",
+                "reservation.list"
+              ],
+              "inform": [
+                "room.details",
+                "client.ask"
+              ],
+              "plus": [
+                "room.details"
+              ],
+              "chammbr": [
+                "room.details"
+              ],
+              "detaille-moi": [
+                "room.details"
+              ],
+              "as-tu": [
+                "room.details"
+              ],
+              "votr": [
+                "room.ask",
+                "rent.ask"
+              ],
+              "vos": [
+                "room.ask"
+              ],
+              "concern": [
+                "room.ask",
+                "client.ask"
+              ],
+              "du": [
+                "reservation.create",
+                "rent.create",
+                "client.ask",
+                "realisation.ask"
+              ],
+              "%datedebut%": [
+                "reservation.create",
+                "rent.create"
+              ],
+              "%datefin%": [
+                "reservation.create",
+                "rent.create"
+              ],
+              "%nomclient%": [
+                "reservation.create",
+                "rent.create",
+                "client.ask"
+              ],
+              "voudr": [
+                "reservation.create"
+              ],
+              "compt": [
+                "reservation.create",
+                "rent.create"
+              ],
+              "nom": [
+                "reservation.create"
+              ],
+              "etap": [
+                "rent.ask"
+              ],
+              "proced": [
+                "rent.ask"
+              ],
+              "condit": [
+                "rent.ask"
+              ],
+              "client": [
+                "client.ask"
+              ],
+              "donne_moi": [
+                "client.ask"
+              ],
+              "infos": [
+                "client.ask"
+              ],
+              "propos": [
+                "client.ask"
+              ],
+              "actuel": [
+                "reservation.list"
+              ],
+              "cour": [
+                "reservation.list"
+              ],
+              "nos": [
+                "realisation.ask"
+              ],
+              "depens": [
+                "realisation.ask"
+              ],
+              "montre-moi": [
+                "realisation.ask",
+                "itinerary.ask"
+              ],
+              "mont": [
+                "realisation.ask"
+              ],
+              "avons-nous": [
+                "realisation.ask"
+              ],
+              "budget": [
+                "realisation.ask"
+              ],
+              "ete": [
+                "realisation.ask"
+              ],
+              "situ": [
+                "realisation.ask"
+              ],
+              "realis": [
+                "realisation.ask"
+              ],
+              "notr": [
+                "realisation.ask"
+              ],
+              "il": [
+                "realisation.ask",
+                "weather.ask"
+              ],
+              "vous": [
+                "realisation.ask"
+              ],
+              "plait": [
+                "realisation.ask"
+              ],
+              "itinerair": [
+                "itinerary.ask"
+              ],
+              "aller": [
+                "itinerary.ask"
+              ],
+              "rendr": [
+                "itinerary.ask"
+              ],
+              "ver": [
+                "itinerary.ask"
+              ],
+              "chemin": [
+                "itinerary.ask"
+              ],
+              "arriv": [
+                "itinerary.ask"
+              ],
+              "temp": [
+                "weather.ask"
+              ],
+              "fait-il": [
+                "weather.ask"
+              ],
+              "fait": [
+                "weather.ask"
+              ],
+              "beau": [
+                "weather.ask"
+              ],
+              "meteo": [
+                "weather.ask"
+              ]
+            },
+            "neuralNetwork": {
+              "settings": {
+                "locale": "fr",
+                "tag": "nlu-fr",
+                "keepStopwords": true,
+                "nonefeatureValue": 1,
+                "nonedeltaMultiplier": 1.2,
+                "spellCheck": false,
+                "spellCheckDistance": 1,
+                "filterZeros": true,
+                "log": true
+              },
+              "features": [
+                "bonjour",
+                "salut",
+                "hello",
+                "hey",
+                "ca",
+                "va",
+                "coucou",
+                "hi",
+                "what",
+                "s",
+                "up",
+                "roul",
+                "comment",
+                "tu",
+                "vas",
+                "bien",
+                "j",
+                "esper",
+                "que",
+                "au",
+                "revoir",
+                "bye",
+                "a",
+                "bientot",
+                "se",
+                "you",
+                "la",
+                "prochain",
+                "aid",
+                "march",
+                "ai",
+                "besoin",
+                "d",
+                "aide-moi",
+                "peux-tu",
+                "m",
+                "un",
+                "coup",
+                "de",
+                "main",
+                "ne",
+                "ser",
+                "pas",
+                "refus",
+                "fair",
+                "une",
+                "locat",
+                "je",
+                "veux",
+                "lou",
+                "chambr",
+                "pass",
+                "prendr",
+                "y",
+                "prend",
+                "pour",
+                "dis-moi",
+                "c",
+                "est",
+                "dan",
+                "l",
+                "hotel",
+                "confirm",
+                "ma",
+                "reserv",
+                "decrirais-tu",
+                "donne-moi",
+                "detail",
+                "sur",
+                "parle-moi",
+                "qu",
+                "est-ce",
+                "peux",
+                "me",
+                "dir",
+                "quel",
+                "sont",
+                "le",
+                "caracterist",
+                "qui",
+                "rend",
+                "cet",
+                "special",
+                "decr",
+                "en",
+                "quelqu",
+                "mot",
+                "%chambre%",
+                "inform",
+                "plus",
+                "chammbr",
+                "detaille-moi",
+                "as-tu",
+                "votr",
+                "vos",
+                "concern",
+                "du",
+                "%datedebut%",
+                "%datefin%",
+                "%nomclient%",
+                "voudr",
+                "compt",
+                "nom",
+                "etap",
+                "proced",
+                "condit",
+                "client",
+                "donne_moi",
+                "infos",
+                "propos",
+                "actuel",
+                "cour",
+                "nos",
+                "depens",
+                "montre-moi",
+                "mont",
+                "avons-nous",
+                "budget",
+                "ete",
+                "situ",
+                "realis",
+                "notr",
+                "il",
+                "vous",
+                "plait",
+                "itinerair",
+                "aller",
+                "rendr",
+                "ver",
+                "chemin",
+                "arriv",
+                "temp",
+                "fait-il",
+                "fait",
+                "beau",
+                "meteo"
+              ],
+              "intents": [
+                "greetings.hello",
+                "goodbye.bye",
+                "help.ask",
+                "location.ask",
+                "reservation.confirm",
+                "place.ask",
+                "room.details",
+                "room.ask",
+                "reservation.create",
+                "rent.ask",
+                "rent.create",
+                "client.ask",
+                "reservation.list",
+                "realisation.ask",
+                "itinerary.ask",
+                "weather.ask"
+              ],
+              "perceptrons": [
+                [
+                  8.360431671142578,
+                  8.359792709350586,
+                  8.35707950592041,
+                  8.354024887084961,
+                  2.9645543098449707,
+                  5.7533793449401855,
+                  8.366547584533691,
+                  8.362778663635254,
+                  2.9831793308258057,
+                  2.415167808532715,
+                  2.9831793308258057,
+                  5.3676018714904785,
+                  -0.6380175352096558,
+                  4.191987991333008,
+                  4.876384735107422,
+                  -0.6843248605728149,
+                  -0.35237643122673035,
+                  0.512190580368042,
+                  -0.1722048968076706,
+                  -3.0276999473571777,
+                  -3.01224422454834,
+                  -5.928736209869385,
+                  -3.452726125717163,
+                  -2.544853925704956,
+                  -3.1970670223236084,
+                  -2.798271656036377,
+                  -3.0338947772979736,
+                  -0.8620511889457703,
+                  -5.927579402923584,
+                  -8.161099433898926,
+                  -0.7869555354118347,
+                  -0.7869555354118347,
+                  -0.7869555354118347,
+                  -5.912370204925537,
+                  -0.814106822013855,
+                  -0.9779788851737976,
+                  -0.7386985421180725,
+                  -0.7386985421180725,
+                  -1.951320767402649,
+                  -0.7386985421180725,
+                  -0.44325974583625793,
+                  -0.44325974583625793,
+                  -0.44325974583625793,
+                  -0.44325974583625793,
+                  -1.4507970809936523,
+                  -2.015129804611206,
+                  -1.7879316806793213,
+                  -1.6495130062103271,
+                  -1.4855254888534546,
+                  -0.5211433172225952,
+                  -3.5948972702026367,
+                  -0.23336918652057648,
+                  -0.05765585973858833,
+                  -0.08199369162321091,
+                  -0.08199369162321091,
+                  -0.3219098448753357,
+                  -0.0017763577634468675,
+                  -0.0017763577634468675,
+                  -0.4709305763244629,
+                  -0.0017763577634468675,
+                  -2.2124648094177246,
+                  -2.586036443710327,
+                  -2.8013131618499756,
+                  -1.4041749238967896,
+                  -1.7314975261688232,
+                  -0.46710580587387085,
+                  -1.641408920288086,
+                  -1.5366805791854858,
+                  -1.6201666593551636,
+                  -0.05389465019106865,
+                  -1.057309865951538,
+                  -1.057309865951538,
+                  -0.5855669379234314,
+                  -0.5855669379234314,
+                  -0.5855669379234314,
+                  -2.6582789421081543,
+                  -0.4804324805736542,
+                  -1.1841176748275757,
+                  0,
+                  -0.37291446328163147,
+                  -0.37291446328163147,
+                  -0.37291446328163147,
+                  -0.37291446328163147,
+                  -0.422946572303772,
+                  -0.422946572303772,
+                  -0.422946572303772,
+                  -0.422946572303772,
+                  -0.12027424573898315,
+                  -1.4983415603637695,
+                  0,
+                  0,
+                  -0.3015805780887604,
+                  0,
+                  0,
+                  -2.335552453994751,
+                  -1.5825245380401611,
+                  -0.8696647882461548,
+                  -0.009822521358728409,
+                  -0.009822521358728409,
+                  -2.813204050064087,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.9490839838981628,
+                  -0.007675697561353445,
+                  -0.007675697561353445,
+                  0,
+                  0,
+                  0,
+                  -1.9404571056365967,
+                  -2.590698003768921,
+                  -1.4648281335830688,
+                  -0.4738346338272095,
+                  -0.6501247882843018,
+                  -0.8335961699485779,
+                  0,
+                  -0.05932977423071861,
+                  -0.5946451425552368,
+                  -0.5470858216285706,
+                  -2.355836868286133,
+                  -0.5470858216285706,
+                  -0.5470858216285706,
+                  -0.08759899437427521,
+                  0,
+                  0,
+                  -0.08759899437427521,
+                  0,
+                  0,
+                  -1.636574387550354,
+                  -1.636574387550354,
+                  -1.7878259420394897,
+                  -1.7878259420394897,
+                  -1.2560678720474243,
+                  5.908738348155756
+                ],
+                [
+                  -2.0190951824188232,
+                  -2.0182368755340576,
+                  -2.017258405685425,
+                  -2.016157388687134,
+                  -1.4802497625350952,
+                  -0.604388952255249,
+                  -2.014826774597168,
+                  -2.013446569442749,
+                  -0.6729273200035095,
+                  -0.6729273200035095,
+                  -0.6729273200035095,
+                  -0.5383327007293701,
+                  -4.649102687835693,
+                  -0.7332661747932434,
+                  -0.6427410244941711,
+                  -0.6427410244941711,
+                  -0.45552706718444824,
+                  -0.026156753301620483,
+                  -0.11488056182861328,
+                  5.747542381286621,
+                  6.519631862640381,
+                  12.249313354492188,
+                  6.061046600341797,
+                  6.204687118530273,
+                  4.467045783996582,
+                  7.798343181610107,
+                  0.7444323897361755,
+                  5.46044921875,
+                  -2.123558759689331,
+                  -0.2640238106250763,
+                  -0.36325082182884216,
+                  -0.36325082182884216,
+                  -0.36325082182884216,
+                  -2.036459445953369,
+                  -0.43825840950012207,
+                  -0.47564423084259033,
+                  -0.28979840874671936,
+                  -0.28979840874671936,
+                  -2.9969992637634277,
+                  -0.28979840874671936,
+                  -0.17128990590572357,
+                  -0.17128990590572357,
+                  -0.17128990590572357,
+                  -0.17128990590572357,
+                  -0.1553620547056198,
+                  -0.5036188960075378,
+                  -1.367020845413208,
+                  -0.7115567326545715,
+                  -0.6746922731399536,
+                  -0.8979665040969849,
+                  -2.749124050140381,
+                  -1.2150144577026367,
+                  -0.15619942545890808,
+                  -0.01842883601784706,
+                  -0.01842883601784706,
+                  -1.0267058610916138,
+                  0,
+                  0,
+                  -0.3937723934650421,
+                  0,
+                  -2.8685827255249023,
+                  -3.059175491333008,
+                  -1.0242960453033447,
+                  -0.4701521098613739,
+                  -0.9755468368530273,
+                  -0.0320192314684391,
+                  -1.4560248851776123,
+                  -0.5266510844230652,
+                  -0.3914772868156433,
+                  -0.023179765790700912,
+                  -0.22970496118068695,
+                  -0.22970496118068695,
+                  -0.061705488711595535,
+                  -0.061705488711595535,
+                  -0.061705488711595535,
+                  -1.310965657234192,
+                  -0.19112971425056458,
+                  -0.9572696685791016,
+                  -0.006932510994374752,
+                  -0.14025455713272095,
+                  -0.14025455713272095,
+                  -0.14025455713272095,
+                  -0.14025455713272095,
+                  -0.25161582231521606,
+                  -0.25161582231521606,
+                  -0.25161582231521606,
+                  -0.25161582231521606,
+                  -1.5126553773880005,
+                  -0.3990958333015442,
+                  0,
+                  0,
+                  -0.49934104084968567,
+                  0,
+                  0,
+                  -0.2171548306941986,
+                  -0.29149535298347473,
+                  -1.2199819087982178,
+                  -1.0750123262405396,
+                  -1.0750123262405396,
+                  -2.957508087158203,
+                  0,
+                  0,
+                  -0.05548037216067314,
+                  0,
+                  0,
+                  0,
+                  -0.1874261498451233,
+                  0,
+                  0,
+                  -2.1266214847564697,
+                  0,
+                  0,
+                  -0.5876386165618896,
+                  -1.3604615926742554,
+                  -0.36589857935905457,
+                  -0.1134861633181572,
+                  -0.1134861633181572,
+                  -0.7613598704338074,
+                  -0.6094487905502319,
+                  -0.12560459971427917,
+                  0,
+                  0,
+                  -0.7451155185699463,
+                  0,
+                  0,
+                  -0.3427307605743408,
+                  -0.4814159572124481,
+                  -1.9708279371261597,
+                  0,
+                  -0.09351740032434464,
+                  0,
+                  -0.4535033702850342,
+                  -0.4535033702850342,
+                  -0.7451155185699463,
+                  -0.7451155185699463,
+                  -1.3431658744812012,
+                  2.01968833695627
+                ],
+                [
+                  -1.7328040599822998,
+                  -1.7310690879821777,
+                  -1.7292412519454956,
+                  -1.7273181676864624,
+                  1.3940491676330566,
+                  -4.858184337615967,
+                  -1.7250969409942627,
+                  -1.722929835319519,
+                  -0.5374872088432312,
+                  -0.6672713160514832,
+                  -0.5374872088432312,
+                  -3.1284291744232178,
+                  1.7276009321212769,
+                  -1.7476861476898193,
+                  -1.7214162349700928,
+                  -0.4721538722515106,
+                  -0.13594627380371094,
+                  -0.3957632780075073,
+                  -0.42121219635009766,
+                  -0.8683565855026245,
+                  -0.8683565855026245,
+                  -1.7143498659133911,
+                  -1.0405179262161255,
+                  -0.6947035789489746,
+                  -1.3293174505233765,
+                  -0.4046424627304077,
+                  -0.9949667453765869,
+                  0,
+                  11.910253524780273,
+                  9.381688117980957,
+                  0.3357172906398773,
+                  0.3357172906398773,
+                  0.3357172906398773,
+                  12.526531219482422,
+                  0.5077455639839172,
+                  0.2154335081577301,
+                  3.56357479095459,
+                  3.56357479095459,
+                  0.8022295832633972,
+                  3.56357479095459,
+                  0.27392786741256714,
+                  0.27392786741256714,
+                  0.27392786741256714,
+                  0.27392786741256714,
+                  -0.7443886399269104,
+                  -1.4905524253845215,
+                  -1.247741460800171,
+                  -0.921012282371521,
+                  -0.5717683434486389,
+                  -0.6135497093200684,
+                  -1.7534785270690918,
+                  -0.5531543493270874,
+                  -0.1104225218296051,
+                  -0.2796424329280853,
+                  -0.2796424329280853,
+                  -0.3814528286457062,
+                  -0.06859235465526581,
+                  -0.06859235465526581,
+                  -0.47916021943092346,
+                  -0.06859235465526581,
+                  -1.4252609014511108,
+                  -1.5985623598098755,
+                  -1.3594433069229126,
+                  -0.3131665885448456,
+                  -1.1800942420959473,
+                  -0.4576082229614258,
+                  -0.5504716038703918,
+                  -0.7836228013038635,
+                  -0.6495038866996765,
+                  -0.21313218772411346,
+                  -0.1557154804468155,
+                  -0.1557154804468155,
+                  -0.013134920038282871,
+                  -0.013134920038282871,
+                  -0.013134920038282871,
+                  -0.9434220194816589,
+                  -0.31365665793418884,
+                  -1.1685194969177246,
+                  -0.04016783460974693,
+                  -0.1310875117778778,
+                  -0.1310875117778778,
+                  -0.1310875117778778,
+                  -0.1310875117778778,
+                  -0.01864032819867134,
+                  -0.01864032819867134,
+                  -0.01864032819867134,
+                  -0.01864032819867134,
+                  -0.28796929121017456,
+                  -0.4223049581050873,
+                  -0.0038844358641654253,
+                  -0.0038844358641654253,
+                  -0.028375372290611267,
+                  -0.005963864736258984,
+                  0,
+                  -0.24248762428760529,
+                  -0.2927885353565216,
+                  -0.3410347104072571,
+                  0,
+                  0,
+                  -1.248457431793213,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.4182279706001282,
+                  -0.3260755240917206,
+                  -0.3260755240917206,
+                  -0.26496121287345886,
+                  0,
+                  0,
+                  -0.6497994065284729,
+                  -1.1234652996063232,
+                  -0.27398306131362915,
+                  -0.13111695647239685,
+                  -0.3912385404109955,
+                  -0.796832263469696,
+                  -0.06644684076309204,
+                  -0.3656436800956726,
+                  -0.0821600928902626,
+                  -0.0821600928902626,
+                  -0.6727778911590576,
+                  -0.0821600928902626,
+                  -0.0821600928902626,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.40918979048728943,
+                  -0.40918979048728943,
+                  -0.5430324077606201,
+                  -0.5430324077606201,
+                  -0.23036497831344604,
+                  1.7534388355750097
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.00008725453517399728,
+                  -0.00008725453517399728,
+                  0,
+                  0,
+                  0,
+                  -0.18503527343273163,
+                  0,
+                  0,
+                  -0.22289113700389862,
+                  -0.022553550079464912,
+                  -0.008668986149132252,
+                  0,
+                  0,
+                  0,
+                  -0.007405100390315056,
+                  -0.2865819036960602,
+                  0,
+                  0,
+                  -1.293013334274292,
+                  0,
+                  2.6519181728363037,
+                  -0.5423697233200073,
+                  0.30340030789375305,
+                  0,
+                  -0.4348362684249878,
+                  0,
+                  0,
+                  0,
+                  -9.164020538330078,
+                  0,
+                  -0.4348362684249878,
+                  2.606630563735962,
+                  -0.33974194526672363,
+                  -0.33974194526672363,
+                  4.430964469909668,
+                  -0.33974194526672363,
+                  -0.33974194526672363,
+                  -0.33974194526672363,
+                  -0.33974194526672363,
+                  -0.33974194526672363,
+                  6.342655181884766,
+                  0.5065069198608398,
+                  9.822918891906738,
+                  5.290889263153076,
+                  2.722076654434204,
+                  5.4429450035095215,
+                  -7.456662178039551,
+                  3.309945583343506,
+                  -0.6817552447319031,
+                  3.044260263442993,
+                  3.044260263442993,
+                  2.1066746711730957,
+                  1.064122200012207,
+                  1.064122200012207,
+                  -0.3876018524169922,
+                  1.064122200012207,
+                  -1.3435486555099487,
+                  -1.3763439655303955,
+                  -7.694383144378662,
+                  -0.09646283090114594,
+                  -1.6358627080917358,
+                  -0.6369047164916992,
+                  -0.08132213354110718,
+                  -2.6640751361846924,
+                  -1.8886454105377197,
+                  -0.3531700074672699,
+                  -0.027505317702889442,
+                  -0.027505317702889442,
+                  -0.007405100390315056,
+                  -0.007405100390315056,
+                  -0.007405100390315056,
+                  -0.5391663312911987,
+                  -0.5391663312911987,
+                  -0.9757298231124878,
+                  -0.01817113161087036,
+                  -0.016397668048739433,
+                  -0.016397668048739433,
+                  -0.016397668048739433,
+                  -0.016397668048739433,
+                  -0.14288830757141113,
+                  -9.149796485900879,
+                  -0.14288830757141113,
+                  -0.14288830757141113,
+                  -5.234583854675293,
+                  -0.14379388093948364,
+                  -1.4236035346984863,
+                  -1.4236035346984863,
+                  -0.18126210570335388,
+                  0,
+                  0,
+                  -0.3912273943424225,
+                  -0.1383063793182373,
+                  -0.2865819036960602,
+                  -1.3143250942230225,
+                  -1.2452045679092407,
+                  -2.2668545246124268,
+                  -0.31748315691947937,
+                  -0.034560177475214005,
+                  -0.2570028305053711,
+                  -0.08671785145998001,
+                  -0.012499445118010044,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.078280508518219,
+                  0,
+                  0,
+                  -1.9008710384368896,
+                  -1.9008710384368896,
+                  0,
+                  0,
+                  0,
+                  -0.29727959632873535,
+                  0,
+                  -0.10721610486507416,
+                  -0.18503527343273163,
+                  -0.18503527343273163,
+                  -0.18503527343273163,
+                  -0.18503527343273163,
+                  -0.18503527343273163,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.0679382266412816
+                ],
+                [
+                  -0.3165857195854187,
+                  -0.3112695813179016,
+                  -0.30553779006004333,
+                  -0.29990580677986145,
+                  -0.30090057849884033,
+                  -0.1594942808151245,
+                  -0.2926105558872223,
+                  -0.2884378135204315,
+                  -0.11787798255681992,
+                  -0.23950442671775818,
+                  -0.11787798255681992,
+                  -0.12229763716459274,
+                  -0.2919866144657135,
+                  -0.1845453381538391,
+                  -0.15994839370250702,
+                  -0.12930306792259216,
+                  -0.15977683663368225,
+                  -0.02832883968949318,
+                  -0.05138987675309181,
+                  -0.2933671474456787,
+                  -0.10867674648761749,
+                  -0.28069284558296204,
+                  -0.46140456199645996,
+                  -0.043886322528123856,
+                  -0.20215843617916107,
+                  -0.15078404545783997,
+                  -1.3973400592803955,
+                  0,
+                  -0.30271685123443604,
+                  -0.0010103982640430331,
+                  -0.12043533474206924,
+                  -0.12043533474206924,
+                  -0.12043533474206924,
+                  -0.27693742513656616,
+                  -0.08007843792438507,
+                  -0.08007843792438507,
+                  -0.23206599056720734,
+                  -0.23206599056720734,
+                  0.943604052066803,
+                  -0.23206599056720734,
+                  -0.1296524554491043,
+                  -0.1296524554491043,
+                  -0.1296524554491043,
+                  -0.1296524554491043,
+                  -0.03496669977903366,
+                  -1.6129361391067505,
+                  -0.7927192449569702,
+                  2.2249913215637207,
+                  2.467050075531006,
+                  -0.7325085401535034,
+                  -2.706801414489746,
+                  -0.031924184411764145,
+                  -0.7927192449569702,
+                  0,
+                  0,
+                  -0.6296060085296631,
+                  0,
+                  0,
+                  -0.07726624608039856,
+                  0,
+                  -0.5932580232620239,
+                  -0.6856197714805603,
+                  9.321127891540527,
+                  0.95860356092453,
+                  3.7432022094726562,
+                  -0.07995792478322983,
+                  -0.058840714395046234,
+                  -0.9770705103874207,
+                  -0.8094630241394043,
+                  -0.1597435623407364,
+                  -0.0930972471833229,
+                  -0.0930972471833229,
+                  -0.012299220077693462,
+                  -0.012299220077693462,
+                  -0.012299220077693462,
+                  -0.4312686324119568,
+                  -0.23885096609592438,
+                  -0.5771113038063049,
+                  -0.06187479943037033,
+                  -0.07003621011972427,
+                  -0.07003621011972427,
+                  -0.07003621011972427,
+                  -0.07003621011972427,
+                  -0.004173184745013714,
+                  -0.24574649333953857,
+                  -0.004173184745013714,
+                  -0.004173184745013714,
+                  -1.5785067081451416,
+                  -0.028200162574648857,
+                  -0.571850061416626,
+                  -0.571850061416626,
+                  -0.008473539724946022,
+                  -0.000728051585610956,
+                  0,
+                  -0.07531484216451645,
+                  -0.024564336985349655,
+                  -0.44411516189575195,
+                  -0.6505861878395081,
+                  -0.437613308429718,
+                  -0.8448891043663025,
+                  -0.16835026443004608,
+                  -0.13328103721141815,
+                  -0.02049136534333229,
+                  0,
+                  0,
+                  0,
+                  -0.007414276245981455,
+                  -0.04990348964929581,
+                  -0.04990348964929581,
+                  -0.10149744898080826,
+                  0,
+                  0,
+                  -0.2295738160610199,
+                  -0.309121310710907,
+                  -0.13705746829509735,
+                  -0.060892049223184586,
+                  -0.06573004275560379,
+                  -0.111509770154953,
+                  0,
+                  -0.004001228138804436,
+                  -0.10047724097967148,
+                  -0.10047724097967148,
+                  -0.2740505635738373,
+                  -0.10047724097967148,
+                  -0.10047724097967148,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.10031014680862427,
+                  -0.10031014680862427,
+                  -0.14943625032901764,
+                  -0.14943625032901764,
+                  0,
+                  0.27094672946950565
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.21664732694625854,
+                  -0.11128059029579163,
+                  0,
+                  0,
+                  0,
+                  -0.1170712485909462,
+                  0,
+                  0,
+                  0.7176305055618286,
+                  -0.18610502779483795,
+                  -0.23171524703502655,
+                  -0.07048366218805313,
+                  -0.2592739760875702,
+                  -0.06585478782653809,
+                  -0.031548384577035904,
+                  0,
+                  0,
+                  0,
+                  -8.254963874816895,
+                  0,
+                  -2.6036033630371094,
+                  0,
+                  -1.543031096458435,
+                  0,
+                  0,
+                  -0.0990610122680664,
+                  -0.17075571417808533,
+                  -0.17075571417808533,
+                  -0.17075571417808533,
+                  0,
+                  0,
+                  0,
+                  -0.3809230923652649,
+                  -0.3809230923652649,
+                  1.945189356803894,
+                  -0.3809230923652649,
+                  -0.1677646040916443,
+                  -0.1677646040916443,
+                  -0.1677646040916443,
+                  -0.1677646040916443,
+                  -1.7199125289916992,
+                  -2.5159382820129395,
+                  -1.632047176361084,
+                  -0.35010746121406555,
+                  -0.35010746121406555,
+                  -0.6342374086380005,
+                  -4.77801513671875,
+                  -0.13844801485538483,
+                  -0.01433562207967043,
+                  0,
+                  0,
+                  -1.518993616104126,
+                  -1.632047176361084,
+                  -1.632047176361084,
+                  3.6407692432403564,
+                  -2.3208417892456055,
+                  5.205451011657715,
+                  5.1274261474609375,
+                  -0.7737123966217041,
+                  0,
+                  -0.7737123966217041,
+                  3.640948534011841,
+                  -0.23364479839801788,
+                  1.483911395072937,
+                  1.1630020141601562,
+                  2.4132604598999023,
+                  1.6286202669143677,
+                  1.6286202669143677,
+                  0.051955949515104294,
+                  0.051955949515104294,
+                  0.051955949515104294,
+                  -0.4284731149673462,
+                  1.3130546808242798,
+                  -1.2178473472595215,
+                  2.746523380279541,
+                  1.5766637325286865,
+                  1.5766637325286865,
+                  1.5766637325286865,
+                  1.5766637325286865,
+                  1.08961021900177,
+                  1.08961021900177,
+                  1.08961021900177,
+                  1.08961021900177,
+                  -1.4906728267669678,
+                  -0.6278209686279297,
+                  -0.35010746121406555,
+                  -0.35010746121406555,
+                  -0.005046814680099487,
+                  -0.050310052931308746,
+                  -1.6467558145523071,
+                  -0.008719696663320065,
+                  -0.12466894090175629,
+                  -0.22077612578868866,
+                  0,
+                  0,
+                  -1.5492608547210693,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.3047250211238861,
+                  -0.8457725644111633,
+                  -0.8457725644111633,
+                  -0.026934189721941948,
+                  0,
+                  0,
+                  -0.2642997205257416,
+                  -0.46267685294151306,
+                  -1.9304625988006592,
+                  -0.011561273597180843,
+                  -0.11027395725250244,
+                  -0.45777466893196106,
+                  -0.017505496740341187,
+                  -0.1251705288887024,
+                  -0.2586840093135834,
+                  -0.1170712485909462,
+                  -0.1170712485909462,
+                  -0.1170712485909462,
+                  -0.1170712485909462,
+                  -4.790352821350098,
+                  -3.3811283111572266,
+                  -2.2087337970733643,
+                  -4.996456623077393,
+                  -1.8564244508743286,
+                  -2.396096706390381,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.4056063061220617
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.1263258159160614,
+                  -0.009842751547694206,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.009842751547694206,
+                  -2.6855924129486084,
+                  0,
+                  0,
+                  -3.0297610759735107,
+                  0,
+                  -0.979881227016449,
+                  0,
+                  8.8712797164917,
+                  -2.904726028442383,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.5058033466339111,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.7053844928741455,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.7176120281219482,
+                  -10.05415153503418,
+                  -1.3015414476394653,
+                  -0.09758490324020386,
+                  -1.7807399034500122,
+                  1.3174598217010498,
+                  -0.979881227016449,
+                  0,
+                  0,
+                  0,
+                  -2.8779146671295166,
+                  0,
+                  0,
+                  1.401839017868042,
+                  0,
+                  -1.5332900285720825,
+                  -2.6846606731414795,
+                  0,
+                  0,
+                  -9.68664836883545,
+                  0,
+                  -3.186427593231201,
+                  4.358366012573242,
+                  1.0295041799545288,
+                  4.271663665771484,
+                  -0.009842751547694206,
+                  -0.009842751547694206,
+                  -0.009842751547694206,
+                  -0.009842751547694206,
+                  -0.009842751547694206,
+                  0.8133148550987244,
+                  0.8133148550987244,
+                  -1.76226806640625,
+                  4.3715105056762695,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2.0550007820129395,
+                  0.8867436051368713,
+                  2.0550007820129395,
+                  2.0550007820129395,
+                  5.483613967895508,
+                  0.680908203125,
+                  0.8069415092468262,
+                  0.8069415092468262,
+                  7.036828517913818,
+                  2.476736068725586,
+                  -1.0239439010620117,
+                  -1.6038134098052979,
+                  -1.0677108764648438,
+                  -2.2018144130706787,
+                  -4.014619827270508,
+                  -2.810664415359497,
+                  -3.2198400497436523,
+                  -0.8117554783821106,
+                  -0.8117554783821106,
+                  -0.552245557308197,
+                  -0.4274314343929291,
+                  0,
+                  0,
+                  -0.018921056762337685,
+                  0,
+                  0,
+                  0,
+                  -0.4877370595932007,
+                  -1.16482412815094,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.749115228652954,
+                  -2.935488061046134
+                ],
+                [
+                  -0.10215912759304047,
+                  -0.09895184636116028,
+                  -0.0958390012383461,
+                  -0.09281813353300095,
+                  -0.10713697224855423,
+                  -0.05478668212890625,
+                  -0.09027185291051865,
+                  -0.08760976791381836,
+                  -0.010036274790763855,
+                  -0.30992233753204346,
+                  -0.010036274790763855,
+                  -0.043721072375774384,
+                  -2.5443272590637207,
+                  -0.055802829563617706,
+                  -0.055802829563617706,
+                  -0.055802829563617706,
+                  -0.2375568002462387,
+                  -0.008707820437848568,
+                  -0.008707820437848568,
+                  -0.6808319687843323,
+                  0,
+                  -0.08159196376800537,
+                  -0.2201811671257019,
+                  -0.03835602104663849,
+                  -0.20947888493537903,
+                  -0.005399648565798998,
+                  -7.651794910430908,
+                  0,
+                  -0.09947670996189117,
+                  0,
+                  -0.22014115750789642,
+                  -0.22014115750789642,
+                  -0.7050442695617676,
+                  -0.07583246380090714,
+                  -0.03157316893339157,
+                  -0.03157316893339157,
+                  -0.5631938576698303,
+                  -0.5631938576698303,
+                  3.1849844455718994,
+                  -0.5631938576698303,
+                  -0.3458173871040344,
+                  -0.3458173871040344,
+                  -0.3458173871040344,
+                  -0.3458173871040344,
+                  -0.1915682554244995,
+                  -4.73781156539917,
+                  -2.211491823196411,
+                  -1.9005763530731201,
+                  -1.5346003770828247,
+                  -3.0345685482025146,
+                  8.333867073059082,
+                  -0.18070702254772186,
+                  -1.0187780857086182,
+                  0,
+                  0,
+                  -1.5706005096435547,
+                  -0.04319976270198822,
+                  -0.04319976270198822,
+                  -0.04319976270198822,
+                  -1.5424706935882568,
+                  -3.041949510574341,
+                  0.17829982936382294,
+                  -0.7537316083908081,
+                  0,
+                  -2.3151638507843018,
+                  0,
+                  -1.5174264907836914,
+                  2.8192365169525146,
+                  -1.5057133436203003,
+                  -0.5444753766059875,
+                  -0.0950317308306694,
+                  -0.0950317308306694,
+                  0,
+                  0,
+                  0,
+                  -0.16955627501010895,
+                  0.2423364520072937,
+                  -0.6854662299156189,
+                  -0.8506101369857788,
+                  -0.0950317308306694,
+                  -0.0950317308306694,
+                  -0.0950317308306694,
+                  -0.0950317308306694,
+                  -0.25797438621520996,
+                  -0.4882664978504181,
+                  -0.25797438621520996,
+                  -0.25797438621520996,
+                  -6.543789386749268,
+                  -0.03310982882976532,
+                  0,
+                  0,
+                  -0.9667287468910217,
+                  0,
+                  3.3208515644073486,
+                  6.084375381469727,
+                  -0.027225859463214874,
+                  -0.6878688335418701,
+                  -1.0501588582992554,
+                  -0.6808319687843323,
+                  -2.676788806915283,
+                  -0.26575911045074463,
+                  -0.26575911045074463,
+                  -0.19273947179317474,
+                  -0.11414683610200882,
+                  0,
+                  -0.2771742045879364,
+                  -0.3285534381866455,
+                  -0.06298963725566864,
+                  -0.06298963725566864,
+                  -0.17638202011585236,
+                  0,
+                  0,
+                  -0.4843694567680359,
+                  -0.6920865178108215,
+                  -0.07524904608726501,
+                  -0.13173802196979523,
+                  -0.13173802196979523,
+                  -0.4805338382720947,
+                  0,
+                  0,
+                  -0.4406956136226654,
+                  -0.2895224690437317,
+                  -0.32570528984069824,
+                  -0.2895224690437317,
+                  -0.2895224690437317,
+                  -0.07478699088096619,
+                  0,
+                  0,
+                  -0.12940877676010132,
+                  -0.03521428257226944,
+                  0,
+                  -0.2255001962184906,
+                  -0.2255001962184906,
+                  -0.022542471066117287,
+                  -0.022542471066117287,
+                  0,
+                  -0.11053779255426428
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.0007567289867438376,
+                  0,
+                  0,
+                  -0.7286199927330017,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.0556671619415283,
+                  0,
+                  0,
+                  1.2508494853973389,
+                  0,
+                  -0.12363140285015106,
+                  0,
+                  -3.6450836658477783,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.5746591687202454,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.3758182525634766,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4.131546974182129,
+                  0.6452036499977112,
+                  -4.540696620941162,
+                  0.16427847743034363,
+                  -0.009192069992423058,
+                  -6.144563674926758,
+                  0.6877574324607849,
+                  -0.12363140285015106,
+                  -0.021130863577127457,
+                  0,
+                  0,
+                  -1.9267882108688354,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -3.5485987663269043,
+                  -2.162774085998535,
+                  7.9289021492004395,
+                  0,
+                  0,
+                  -0.6770205497741699,
+                  -0.6063973307609558,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.1132709980010986,
+                  -2.1132709980010986,
+                  -2.565830707550049,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.021130863577127457,
+                  0,
+                  0,
+                  2.418181896209717,
+                  -0.7809298634529114,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.894010603427887,
+                  -2.093282461166382,
+                  7.942515850067139,
+                  1.238208532333374,
+                  2.4948368072509766,
+                  0.17857028543949127,
+                  5.0271992683410645,
+                  3.7511138916015625,
+                  -0.3583042323589325,
+                  -0.009719979017972946,
+                  -0.061653006821870804,
+                  -0.4641440808773041,
+                  -0.029163481667637825,
+                  -0.029163481667637825,
+                  -0.01555418036878109,
+                  -3.4171741008758545,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.0007567289867438376,
+                  0,
+                  0,
+                  -0.0007567289867438376,
+                  -0.0007567289867438376,
+                  -0.0007567289867438376,
+                  -0.0007567289867438376,
+                  -0.0007567289867438376,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.2091629210646
+                ],
+                [
+                  -0.020792517811059952,
+                  -0.019935203716158867,
+                  -0.01911322958767414,
+                  -0.018325136974453926,
+                  -0.38407808542251587,
+                  -0.18283602595329285,
+                  -0.017119884490966797,
+                  -0.01641378365457058,
+                  -0.015246973372995853,
+                  -0.015246973372995853,
+                  -0.015246973372995853,
+                  -0.00875487644225359,
+                  2.0189504623413086,
+                  -0.19844867289066315,
+                  -0.19844867289066315,
+                  0,
+                  -0.7324047088623047,
+                  0,
+                  0,
+                  -0.7379695773124695,
+                  0,
+                  -0.005088869482278824,
+                  -1.3334904909133911,
+                  0,
+                  0.08094023168087006,
+                  -0.07804366946220398,
+                  -2.122502326965332,
+                  0,
+                  -0.7342864871025085,
+                  -0.13704882562160492,
+                  -0.7324047088623047,
+                  -0.7324047088623047,
+                  4.873135089874268,
+                  0,
+                  0,
+                  -2.997692346572876,
+                  0,
+                  0,
+                  -7.160676002502441,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -6.003945827484131,
+                  7.544137954711914,
+                  -0.3495851159095764,
+                  -4.66992712020874,
+                  -1.6509228944778442,
+                  4.684743881225586,
+                  7.072751998901367,
+                  0.8778275847434998,
+                  4.092949867248535,
+                  -2.997692346572876,
+                  -2.997692346572876,
+                  -2.22613263130188,
+                  -0.14111673831939697,
+                  -0.14111673831939697,
+                  -0.14111673831939697,
+                  -0.9885285496711731,
+                  -0.3656579256057739,
+                  -1.208754301071167,
+                  0,
+                  0,
+                  -1.8472248315811157,
+                  0,
+                  -0.020533140748739243,
+                  -0.004622385837137699,
+                  -0.14759573340415955,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.5630452036857605,
+                  0.7400157451629639,
+                  -0.03175697848200798,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -2.1109721660614014,
+                  6.2321295738220215,
+                  -2.1109721660614014,
+                  -2.1109721660614014,
+                  -4.194860935211182,
+                  -0.014412668533623219,
+                  0,
+                  0,
+                  -0.6428837180137634,
+                  0,
+                  -0.8320325613021851,
+                  -2.014216661453247,
+                  -0.34992972016334534,
+                  -0.7379695773124695,
+                  -1.8009322881698608,
+                  -1.8009322881698608,
+                  -1.7352811098098755,
+                  0,
+                  -0.0019298526458442211,
+                  0,
+                  3.4185330867767334,
+                  -1.094091534614563,
+                  -0.7671505808830261,
+                  -0.02332686260342598,
+                  0,
+                  0,
+                  0,
+                  -0.07931824028491974,
+                  -1.0550196170806885,
+                  -0.702772855758667,
+                  -1.1531871557235718,
+                  -0.028712930157780647,
+                  -0.040903300046920776,
+                  -0.2602097988128662,
+                  -0.8235582113265991,
+                  -0.05056394264101982,
+                  -0.4503636956214905,
+                  -0.14317002892494202,
+                  0,
+                  -0.020987318828701973,
+                  0,
+                  0,
+                  -0.020533140748739243,
+                  -0.019176805391907692,
+                  -0.10922486335039139,
+                  -0.020533140748739243,
+                  0,
+                  -0.0003870659857057035,
+                  -0.07117406278848648,
+                  -0.07117406278848648,
+                  -0.020987318828701973,
+                  -0.020987318828701973,
+                  0,
+                  -3.085884022559863
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -3.4258546829223633,
+                  0,
+                  0,
+                  0,
+                  -0.04552621766924858,
+                  0,
+                  0,
+                  -0.2253471165895462,
+                  -0.10779285430908203,
+                  0,
+                  -0.796321451663971,
+                  -0.011523676104843616,
+                  -2.5382609367370605,
+                  0,
+                  3.381723165512085,
+                  -0.7996432781219482,
+                  0,
+                  0,
+                  -0.04552621766924858,
+                  -0.04552621766924858,
+                  -0.04552621766924858,
+                  0,
+                  0,
+                  -0.19504718482494354,
+                  -0.08554404228925705,
+                  -0.08554404228925705,
+                  1.012804388999939,
+                  -0.08554404228925705,
+                  -0.02523718774318695,
+                  -0.02523718774318695,
+                  -0.02523718774318695,
+                  -0.02523718774318695,
+                  -0.15582500398159027,
+                  -4.833378314971924,
+                  8.642470359802246,
+                  -0.35249486565589905,
+                  -0.09852347522974014,
+                  9.068653106689453,
+                  -0.1946329027414322,
+                  -2.5382609367370605,
+                  -1.9135016202926636,
+                  -0.19504718482494354,
+                  -0.19504718482494354,
+                  -0.07440017908811569,
+                  -0.011052144691348076,
+                  -0.011052144691348076,
+                  -0.5166264176368713,
+                  -0.011052144691348076,
+                  -0.05117976665496826,
+                  -0.05117976665496826,
+                  0,
+                  0,
+                  -8.770015716552734,
+                  0,
+                  -0.5133312344551086,
+                  -4.9567718505859375,
+                  -2.0349254608154297,
+                  -4.964035987854004,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.4986374378204346,
+                  -1.4557451009750366,
+                  -1.4098684787750244,
+                  -0.6641342043876648,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.04711437597870827,
+                  0,
+                  0,
+                  4.345345497131348,
+                  -2.0174753665924072,
+                  -0.24264280498027802,
+                  -0.24264280498027802,
+                  0,
+                  -1.011944055557251,
+                  0,
+                  0,
+                  -0.17141708731651306,
+                  -0.28807082772254944,
+                  1.0119645595550537,
+                  1.0119645595550537,
+                  -0.3697812259197235,
+                  0,
+                  1.040405511856079,
+                  -2.468332529067993,
+                  0,
+                  0,
+                  0,
+                  -0.8628430962562561,
+                  -0.30064260959625244,
+                  -0.30064260959625244,
+                  -0.9122305512428284,
+                  -0.647010326385498,
+                  -0.04711437597870827,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.02430708147585392,
+                  -0.03189036250114441,
+                  0,
+                  0,
+                  -0.0030763938557356596,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.20148606598377228,
+                  -3.4746906593840143
+                ],
+                [
+                  -0.20677679777145386,
+                  -0.21328780055046082,
+                  -0.20566658675670624,
+                  -0.19831235706806183,
+                  -0.2748751938343048,
+                  -0.13412950932979584,
+                  -0.18573598563671112,
+                  -0.1790764033794403,
+                  -0.07864755392074585,
+                  -0.2933499813079834,
+                  -0.07864755392074585,
+                  -0.10518178343772888,
+                  -0.9558207392692566,
+                  -0.18147380650043488,
+                  -0.1478540599346161,
+                  -0.14030610024929047,
+                  -0.19217215478420258,
+                  -0.03515002503991127,
+                  -0.06557601690292358,
+                  -0.8606917858123779,
+                  -0.063733771443367,
+                  -0.16244016587734222,
+                  1.225909948348999,
+                  -1.1059658527374268,
+                  -0.4611947536468506,
+                  -0.035523198544979095,
+                  -1.6855396032333374,
+                  0,
+                  -0.2316005825996399,
+                  0,
+                  -0.12626585364341736,
+                  -0.12626585364341736,
+                  -0.12626585364341736,
+                  -0.1302490234375,
+                  -0.052972860634326935,
+                  -0.052972860634326935,
+                  -0.2163969874382019,
+                  -0.2163969874382019,
+                  0.16270475089550018,
+                  -0.2163969874382019,
+                  -0.1139414831995964,
+                  -0.1139414831995964,
+                  -0.1139414831995964,
+                  -0.1139414831995964,
+                  -0.39086493849754333,
+                  -0.41268640756607056,
+                  -0.043185003101825714,
+                  -0.4431341886520386,
+                  -0.4431341886520386,
+                  -0.13147956132888794,
+                  -2.9219472408294678,
+                  -0.05774034559726715,
+                  -0.010910729877650738,
+                  0,
+                  0,
+                  -1.7020310163497925,
+                  0,
+                  0,
+                  -0.03295384347438812,
+                  0,
+                  -2.405087947845459,
+                  -2.405087947845459,
+                  -0.05983792990446091,
+                  0,
+                  -2.0117709636688232,
+                  0,
+                  0.612261950969696,
+                  2.328953742980957,
+                  1.8505586385726929,
+                  0,
+                  -0.012850981205701828,
+                  -0.012850981205701828,
+                  -0.012850981205701828,
+                  -0.012850981205701828,
+                  -0.012850981205701828,
+                  -1.0373101234436035,
+                  -0.7288698554039001,
+                  -0.726962149143219,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.03162902221083641,
+                  0,
+                  0,
+                  -2.587502956390381,
+                  2.3849568367004395,
+                  -0.19397756457328796,
+                  -0.19397756457328796,
+                  0,
+                  -0.026879288256168365,
+                  0,
+                  -0.16194787621498108,
+                  1.916689395904541,
+                  1.1834094524383545,
+                  -0.8974765539169312,
+                  -0.8974765539169312,
+                  10.14926528930664,
+                  0,
+                  0,
+                  -0.11184994131326675,
+                  0,
+                  0,
+                  0,
+                  0.7368870377540588,
+                  1.1252743005752563,
+                  1.1252743005752563,
+                  2.8617331981658936,
+                  -0.030505027621984482,
+                  -0.03162902221083641,
+                  -0.3676334321498871,
+                  -1.047785997390747,
+                  -0.19408226013183594,
+                  -0.0771762877702713,
+                  -0.24727210402488708,
+                  -1.0682321786880493,
+                  -0.09686437249183655,
+                  -0.17022070288658142,
+                  -0.3664183020591736,
+                  -0.12268709391355515,
+                  -0.33145448565483093,
+                  -0.12268709391355515,
+                  -0.12268709391355515,
+                  -0.11590268462896347,
+                  -0.0769152045249939,
+                  -0.041319768875837326,
+                  -0.1380823403596878,
+                  -0.038374464958906174,
+                  -0.007886003702878952,
+                  -0.027223769575357437,
+                  -0.027223769575357437,
+                  -0.11675206571817398,
+                  -0.11675206571817398,
+                  -0.03219902887940407,
+                  -0.11837633289101115
+                ],
+                [
+                  -0.014615100808441639,
+                  -0.014002491720020771,
+                  -0.013415561057627201,
+                  -0.012853232212364674,
+                  -0.028517721220850945,
+                  -0.01231447421014309,
+                  -0.011798298917710781,
+                  -0.011303759180009365,
+                  -0.00638805516064167,
+                  -0.16534438729286194,
+                  -0.00638805516064167,
+                  -0.010046010836958885,
+                  -1.6927684545516968,
+                  -0.023652436211705208,
+                  -0.023652436211705208,
+                  -0.023652436211705208,
+                  -0.05583569407463074,
+                  -0.008440792560577393,
+                  -0.008440792560577393,
+                  -1.3484457731246948,
+                  -0.009362214244902134,
+                  -0.008969786576926708,
+                  -0.7941214442253113,
+                  0,
+                  -0.32020655274391174,
+                  -0.004072209354490042,
+                  2.9986445903778076,
+                  -0.27631676197052,
+                  -0.017371894791722298,
+                  0,
+                  -0.0410643108189106,
+                  -0.0410643108189106,
+                  -0.3881147801876068,
+                  -0.004225265234708786,
+                  -0.003599329851567745,
+                  -0.1522023230791092,
+                  -0.08598394691944122,
+                  -0.08598394691944122,
+                  -1.7885398864746094,
+                  -0.08598394691944122,
+                  -0.033028699457645416,
+                  -0.033028699457645416,
+                  -0.033028699457645416,
+                  -0.033028699457645416,
+                  -1.6155962944030762,
+                  -2.533245325088501,
+                  -0.715705156326294,
+                  -2.7144415378570557,
+                  -0.24080605804920197,
+                  -0.5255315899848938,
+                  0.44865232706069946,
+                  -0.1554509401321411,
+                  -0.19155657291412354,
+                  -0.14590349793434143,
+                  -0.14590349793434143,
+                  0.8185682892799377,
+                  -0.003061125287786126,
+                  -0.003061125287786126,
+                  -0.7103257179260254,
+                  -0.003061125287786126,
+                  -0.577724277973175,
+                  -0.577724277973175,
+                  -3.438488006591797,
+                  -2.009617805480957,
+                  8.468811988830566,
+                  0,
+                  -0.3550633490085602,
+                  -4.0195722579956055,
+                  -1.340792179107666,
+                  -0.6112635731697083,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.5013890266418457,
+                  -1.0883036851882935,
+                  5.193280220031738,
+                  -3.219264030456543,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.2301945686340332,
+                  -0.13497984409332275,
+                  -0.2301945686340332,
+                  -0.2301945686340332,
+                  2.1942806243896484,
+                  -1.340792179107666,
+                  0,
+                  0,
+                  -0.321865051984787,
+                  -0.026075050234794617,
+                  0,
+                  0,
+                  0,
+                  -1.6565659046173096,
+                  -3.4949398040771484,
+                  -1.3735476732254028,
+                  -4.642752170562744,
+                  -2.1213111877441406,
+                  -2.1213111877441406,
+                  -0.02217458002269268,
+                  -0.3101175129413605,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2.5946240425109863,
+                  0.12328063696622849,
+                  -0.23371444642543793,
+                  -0.7744150161743164,
+                  -0.281617671251297,
+                  -0.06022534519433975,
+                  -0.1762114018201828,
+                  -0.9679635763168335,
+                  -0.07326223701238632,
+                  -0.08236867934465408,
+                  -0.34407755732536316,
+                  -0.10597088932991028,
+                  -0.17418423295021057,
+                  -0.10597088932991028,
+                  -0.10597088932991028,
+                  -0.12759248912334442,
+                  -0.16672681272029877,
+                  0,
+                  -0.22028449177742004,
+                  -0.29855307936668396,
+                  0,
+                  -0.016921604052186012,
+                  -0.016921604052186012,
+                  -0.01522789616137743,
+                  -0.01522789616137743,
+                  -0.32581627368927,
+                  -3.236917117144598
+                ],
+                [
+                  -0.2623768448829651,
+                  -0.2588169574737549,
+                  -0.258186399936676,
+                  -0.25778821110725403,
+                  -0.9796624183654785,
+                  -0.4664071202278137,
+                  -0.25736725330352783,
+                  -0.2570238709449768,
+                  -0.44724658131599426,
+                  0.5682479739189148,
+                  -0.44724658131599426,
+                  -0.08732984215021133,
+                  1.074865460395813,
+                  -0.6603695750236511,
+                  -0.6603695750236511,
+                  -0.08216710388660431,
+                  -0.1204967200756073,
+                  -0.025309834629297256,
+                  -0.025309834629297256,
+                  -0.1300002634525299,
+                  -0.1300002634525299,
+                  -0.25554710626602173,
+                  0.09209269285202026,
+                  -0.31563955545425415,
+                  1.8478981256484985,
+                  -2.0833077430725098,
+                  -2.0590834617614746,
+                  0,
+                  -0.251663476228714,
+                  -0.33500581979751587,
+                  -0.07620450854301453,
+                  -0.07620450854301453,
+                  -0.07620450854301453,
+                  -0.24987909197807312,
+                  -0.04264068976044655,
+                  -0.09830840677022934,
+                  -0.0942593440413475,
+                  -0.0942593440413475,
+                  -0.6224663853645325,
+                  -0.0942593440413475,
+                  -0.04144361987709999,
+                  -0.04144361987709999,
+                  -0.04144361987709999,
+                  -0.04144361987709999,
+                  -0.25872868299484253,
+                  -0.967694103717804,
+                  -1.290659785270691,
+                  -0.1265033483505249,
+                  -0.06560812890529633,
+                  -0.66700679063797,
+                  -1.8603756427764893,
+                  0.20395667850971222,
+                  -0.0564396008849144,
+                  -0.03308573737740517,
+                  -0.03308573737740517,
+                  -1.1041865348815918,
+                  0,
+                  0,
+                  -0.20756389200687408,
+                  0,
+                  -2.056990146636963,
+                  -2.409987688064575,
+                  -0.11307820677757263,
+                  -0.03804120421409607,
+                  -0.10260643064975739,
+                  0,
+                  -0.5483561158180237,
+                  -0.5852195620536804,
+                  -3.5300185680389404,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2.8953640460968018,
+                  0.26052388548851013,
+                  1.7469499111175537,
+                  -0.49829041957855225,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.819656252861023,
+                  -0.6581652164459229,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.26221197843551636,
+                  0,
+                  -0.2844426929950714,
+                  0.07591931521892548,
+                  0,
+                  0,
+                  -0.7681131362915039,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.5396220684051514,
+                  -0.7681131362915039,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6.467564105987549,
+                  4.4117889404296875,
+                  3.1052753925323486,
+                  4.6732707023620605,
+                  1.985013723373413,
+                  4.856331825256348,
+                  1.8169243335723877,
+                  4.29359769821167,
+                  3.8865246772766113,
+                  1.0156984329223633,
+                  0.5498639941215515,
+                  1.0156984329223633,
+                  1.0156984329223633,
+                  -0.36932697892189026,
+                  -0.5970263481140137,
+                  -0.28208720684051514,
+                  -0.3788686990737915,
+                  -0.32459092140197754,
+                  -0.04989022761583328,
+                  -1.5709432363510132,
+                  -1.5709432363510132,
+                  -0.443265825510025,
+                  -0.443265825510025,
+                  -0.0851672813296318,
+                  0.26105058996439107
+                ],
+                [
+                  -0.11527597904205322,
+                  -0.11057887971401215,
+                  -0.10607302188873291,
+                  -0.10175062716007233,
+                  -0.4580586552619934,
+                  -0.20689168572425842,
+                  -0.09364835917949677,
+                  -0.08983185142278671,
+                  -0.05692131072282791,
+                  -0.05692131072282791,
+                  -0.05692131072282791,
+                  -0.05182241275906563,
+                  -0.24443970620632172,
+                  -0.7298902869224548,
+                  -0.2959606945514679,
+                  -0.08094293624162674,
+                  -0.08284087479114532,
+                  -0.025573713704943657,
+                  -0.41647669672966003,
+                  -0.03999122604727745,
+                  -0.03999122604727745,
+                  -0.05904034152626991,
+                  6.035176753997803,
+                  -2.9768662452697754,
+                  1.9592869281768799,
+                  -0.41789165139198303,
+                  -1.8517686128616333,
+                  -1.1948518753051758,
+                  -0.08213629573583603,
+                  -0.08130335807800293,
+                  -0.03808687627315521,
+                  -0.03808687627315521,
+                  -0.03808687627315521,
+                  -0.018394017592072487,
+                  -0.015430610626935959,
+                  -0.08996544033288956,
+                  -0.033118486404418945,
+                  -0.033118486404418945,
+                  -3.5855460166931152,
+                  -0.033118486404418945,
+                  -0.014354503713548183,
+                  -0.014354503713548183,
+                  -0.014354503713548183,
+                  -0.014354503713548183,
+                  -0.8376624584197998,
+                  -0.9938926100730896,
+                  -0.9333784580230713,
+                  -0.1406237632036209,
+                  -0.03871869668364525,
+                  -0.1654818207025528,
+                  -1.32115638256073,
+                  -0.09251849353313446,
+                  -1.193172812461853,
+                  -0.06681952625513077,
+                  -0.06681952625513077,
+                  -0.04885944351553917,
+                  -0.5962460041046143,
+                  -0.5962460041046143,
+                  -3.7088370323181152,
+                  -0.5962460041046143,
+                  3.5118255615234375,
+                  3.500108003616333,
+                  0,
+                  0,
+                  -0.21529145538806915,
+                  -3.7316102981567383,
+                  1.084046483039856,
+                  -1.0410394668579102,
+                  -1.551377773284912,
+                  -0.8095102906227112,
+                  -0.46450456976890564,
+                  -0.46450456976890564,
+                  -0.36852598190307617,
+                  -0.36852598190307617,
+                  -0.36852598190307617,
+                  -0.55078125,
+                  -0.6446611881256104,
+                  0.8425890207290649,
+                  -0.6446611881256104,
+                  -0.008439064025878906,
+                  -0.008439064025878906,
+                  -0.008439064025878906,
+                  -0.008439064025878906,
+                  -1.0688215494155884,
+                  -1.0688215494155884,
+                  -1.0688215494155884,
+                  -1.0688215494155884,
+                  -0.21529145538806915,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.21529145538806915,
+                  -0.21529145538806915,
+                  -0.21529145538806915,
+                  -0.21529145538806915,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -1.1920877695083618,
+                  2.744001626968384,
+                  0,
+                  0,
+                  -1.1920877695083618,
+                  -1.1920877695083618,
+                  0,
+                  0,
+                  0,
+                  -0.08476487547159195,
+                  0,
+                  0,
+                  4.062723636627197,
+                  4.536154747009277,
+                  2.5798592567443848,
+                  5.185545921325684,
+                  1.555088996887207,
+                  4.536640167236328,
+                  -0.18834775686264038,
+                  -0.18834775686264038,
+                  -0.08476487547159195,
+                  -0.08476487547159195,
+                  -0.16310350596904755,
+                  -3.0555671641551707
+                ],
+                [
+                  -0.5988848209381104,
+                  -0.5846033096313477,
+                  -0.5742140412330627,
+                  -0.5614740252494812,
+                  -0.5826416015625,
+                  -0.30788373947143555,
+                  -0.5475047826766968,
+                  -0.5385273694992065,
+                  -0.2322605550289154,
+                  -0.5819589495658875,
+                  -0.2322605550289154,
+                  -0.21339263021945953,
+                  -0.8738833665847778,
+                  -0.34054774045944214,
+                  -0.34054774045944214,
+                  -0.2151695042848587,
+                  -0.1645394116640091,
+                  -0.04959627613425255,
+                  -0.04959627613425255,
+                  -0.34184738993644714,
+                  -0.33959320187568665,
+                  -0.5151903629302979,
+                  -1.6481242179870605,
+                  -0.17057693004608154,
+                  -0.8145121932029724,
+                  -0.20454639196395874,
+                  2.5959889888763428,
+                  -1.4341907501220703,
+                  -0.5306310057640076,
+                  -0.022453673183918,
+                  -0.09029322117567062,
+                  -0.09029322117567062,
+                  -0.2407824546098709,
+                  -0.48685532808303833,
+                  -0.1211279109120369,
+                  -0.1211279109120369,
+                  -0.05842049419879913,
+                  -0.05842049419879913,
+                  -1.0949028730392456,
+                  -0.05842049419879913,
+                  -0.03313026577234268,
+                  -0.03313026577234268,
+                  -0.03313026577234268,
+                  -0.03313026577234268,
+                  -0.031731344759464264,
+                  -0.2244659662246704,
+                  -0.7988685369491577,
+                  -0.17384591698646545,
+                  -0.17384591698646545,
+                  -0.03772536292672157,
+                  -2.105276584625244,
+                  -0.595056414604187,
+                  -0.006978100165724754,
+                  0,
+                  0,
+                  -0.37365466356277466,
+                  0,
+                  0,
+                  -0.020377952605485916,
+                  0,
+                  -1.4264923334121704,
+                  -1.4713168144226074,
+                  -0.29100266098976135,
+                  -0.1359396129846573,
+                  -0.3024367690086365,
+                  -0.003566585946828127,
+                  4.521669387817383,
+                  -0.6233428120613098,
+                  -0.4464070796966553,
+                  -0.0029579587280750275,
+                  -0.03368152678012848,
+                  -0.03368152678012848,
+                  0,
+                  0,
+                  0,
+                  3.1148440837860107,
+                  -1.2385103702545166,
+                  -1.665635108947754,
+                  -0.052594367414712906,
+                  -0.03368152678012848,
+                  -0.03368152678012848,
+                  -0.03368152678012848,
+                  -0.03368152678012848,
+                  -0.27172285318374634,
+                  -0.27172285318374634,
+                  -0.27172285318374634,
+                  -0.27172285318374634,
+                  -0.6510124206542969,
+                  -0.9361966252326965,
+                  -0.00287287263199687,
+                  -0.00287287263199687,
+                  -0.9770368337631226,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.8077592849731445,
+                  -0.003585649188607931,
+                  -0.003585649188607931,
+                  -0.8008605241775513,
+                  0,
+                  0,
+                  0,
+                  -0.1310119926929474,
+                  0,
+                  0,
+                  -0.7975462675094604,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  -0.7118080854415894,
+                  -1.6788285970687866,
+                  -0.007877337746322155,
+                  -0.9633486270904541,
+                  -0.9633486270904541,
+                  -0.32714828848838806,
+                  0,
+                  0,
+                  -0.32714828848838806,
+                  -0.32226336002349854,
+                  4.380239963531494,
+                  -0.32226336002349854,
+                  -0.32226336002349854,
+                  -1.0664938688278198,
+                  -0.016010047867894173,
+                  0,
+                  -1.0436935424804688,
+                  0,
+                  0,
+                  5.342268943786621,
+                  5.342268943786621,
+                  4.709570407867432,
+                  4.709570407867432,
+                  6.681706428527832,
+                  0.48633237756353115
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "intentDomains": {},
+    "extraSentences": [
+      [
+        "fr",
+        "bonjour"
+      ],
+      [
+        "fr",
+        "salut"
+      ],
+      [
+        "fr",
+        "hello"
+      ],
+      [
+        "fr",
+        "hey"
+      ],
+      [
+        "fr",
+        "ça va?"
+      ],
+      [
+        "fr",
+        "coucou"
+      ],
+      [
+        "fr",
+        "hi"
+      ],
+      [
+        "fr",
+        "what's up"
+      ],
+      [
+        "fr",
+        "ça roule?"
+      ],
+      [
+        "fr",
+        "comment tu vas?"
+      ],
+      [
+        "fr",
+        "tu vas bien?"
+      ],
+      [
+        "fr",
+        "J'espère que tu vas bien"
+      ],
+      [
+        "fr",
+        "comment ça va?"
+      ],
+      [
+        "fr",
+        "au revoir"
+      ],
+      [
+        "fr",
+        "bye"
+      ],
+      [
+        "fr",
+        "à bientôt"
+      ],
+      [
+        "fr",
+        "see you"
+      ],
+      [
+        "fr",
+        "à la prochaine"
+      ],
+      [
+        "fr",
+        "aide"
+      ],
+      [
+        "fr",
+        "comment ça marche ?"
+      ],
+      [
+        "fr",
+        "j'ai besoin d'aide"
+      ],
+      [
+        "fr",
+        "aide-moi"
+      ],
+      [
+        "fr",
+        "peux-tu m'aider ?"
+      ],
+      [
+        "fr",
+        "j'ai besoin d'un coup de main"
+      ],
+      [
+        "fr",
+        "un coup de main ne serait pas de refus"
+      ],
+      [
+        "fr",
+        "Comment faire une location ?"
+      ],
+      [
+        "fr",
+        "je veux louer une chambre"
+      ],
+      [
+        "fr",
+        "comment se passe la location"
+      ],
+      [
+        "fr",
+        "je veux prendre une chambre de location"
+      ],
+      [
+        "fr",
+        "comment je m'y prends pour louer une chambre"
+      ],
+      [
+        "fr",
+        "comment faire pour louer une chambre?"
+      ],
+      [
+        "fr",
+        "dis-moi c'est comment de faire une location de chambres dans l'hotel"
+      ],
+      [
+        "fr",
+        "confirmer ma réservation"
+      ],
+      [
+        "fr",
+        "je veux confirmer"
+      ],
+      [
+        "fr",
+        "confirmation de réservation"
+      ],
+      [
+        "fr",
+        "comment décrirais-tu l'hotel"
+      ],
+      [
+        "fr",
+        "comment est l'hotel?"
+      ],
+      [
+        "fr",
+        "donne-moi des détails sur l'hotel"
+      ],
+      [
+        "fr",
+        "parle-moi de l'hotel"
+      ],
+      [
+        "fr",
+        "qu'est-ce que tu peux me dire sur l'hotel"
+      ],
+      [
+        "fr",
+        "comment est l'hotel?"
+      ],
+      [
+        "fr",
+        "quelles sont les caractéristiques de l'hotel?"
+      ],
+      [
+        "fr",
+        "qu'est-ce qui rend cet hotel spécial?"
+      ],
+      [
+        "fr",
+        "décris l'hotel en quelques mots"
+      ],
+      [
+        "fr",
+        "quels sont les détails de la chambre %chambre% ?"
+      ],
+      [
+        "fr",
+        "détails de la chambre %chambre%"
+      ],
+      [
+        "fr",
+        "informations sur la chambre %chambre%"
+      ],
+      [
+        "fr",
+        "détails pour la chambre %chambre%"
+      ],
+      [
+        "fr",
+        "je veux plus de détails sur la chammbre %chambre%"
+      ],
+      [
+        "fr",
+        "détaille-moi la chambre "
+      ],
+      [
+        "fr",
+        "décris la chambre en quelques mots"
+      ],
+      [
+        "fr",
+        "as-tu des informations sur la chambre %chambre%?"
+      ],
+      [
+        "fr",
+        "parle-moi de la chambre %chambre%"
+      ],
+      [
+        "fr",
+        "quelles sont les caractéristiques de la chambre %chambre% ?"
+      ],
+      [
+        "fr",
+        "comment est la chambre %chambre%?"
+      ],
+      [
+        "fr",
+        "quels sont les chambres de votre hotel?"
+      ],
+      [
+        "fr",
+        "vos chambres ?"
+      ],
+      [
+        "fr",
+        "détails des chambres"
+      ],
+      [
+        "fr",
+        "concernant vos chambres"
+      ],
+      [
+        "fr",
+        "réservation chambre %chambre% du %dateDebut% au %dateFin% pour %nomClient%"
+      ],
+      [
+        "fr",
+        "je voudrais réserver la chambre %chambre% pour le %dateDebut% pour le compte de %nomClient%"
+      ],
+      [
+        "fr",
+        "réservation au nom de %nomClient% pour la chambre %chambre% %dateDebut% %dateFin%"
+      ],
+      [
+        "fr",
+        "faire une réservation chambre %chambre% pour %nomClient%"
+      ],
+      [
+        "fr",
+        "réserver du %dateDebut% au %dateFin% chambre %chambre%"
+      ],
+      [
+        "fr",
+        "réserver au nom de %nomClient% la chambre %chambre% du %dateDebut% au %dateFin%"
+      ],
+      [
+        "fr",
+        "réserver pour %nomClient% chambre %chambre% du %dateDebut% au %dateFin%"
+      ],
+      [
+        "fr",
+        "réserver la chambre %chambre% du %dateDebut% à %dateFin% pour %nomClient%"
+      ],
+      [
+        "fr",
+        "je voudrais réserver une chambre au nom de %nomClient% pour la chambre %chambre% du %dateDebut% à %dateFin%"
+      ],
+      [
+        "fr",
+        "réserver une chambre au nom de %nomClient% pour la chambre %chambre% du %dateDebut% à %dateFin%"
+      ],
+      [
+        "fr",
+        "je veux réserver la chambre %chambre% du %dateDebut% à %dateFin% pour %nomClient%"
+      ],
+      [
+        "fr",
+        "comment louer une chambre ?"
+      ],
+      [
+        "fr",
+        "je veux louer une chambre"
+      ],
+      [
+        "fr",
+        "comment se passe la location d'une chambre ?"
+      ],
+      [
+        "fr",
+        "quelles sont les étapes pour la location d'une chambre?"
+      ],
+      [
+        "fr",
+        "comment faire pour louer une chambre ?"
+      ],
+      [
+        "fr",
+        "je veux prendre une chambre en location"
+      ],
+      [
+        "fr",
+        "comment louer une chambre dans votre hôtel ?"
+      ],
+      [
+        "fr",
+        "comment procéder pour louer une chambre ?"
+      ],
+      [
+        "fr",
+        "quelles sont les conditions pour louer une chambre ?"
+      ],
+      [
+        "fr",
+        "Je veux louer la chambre %chambre%  de %dateDebut% à %dateFin% pour %nomClient%"
+      ],
+      [
+        "fr",
+        "louer la chambre %chambre% du %dateDebut% au %dateFin% pour %nomClient%"
+      ],
+      [
+        "fr",
+        "location de la chambre %chambre% du %dateDebut% au %dateFin% pour %nomClient%"
+      ],
+      [
+        "fr",
+        "je veux louer la chambre %chambre% pour le compte de %nomClient% du %dateDebut% au %dateFin%"
+      ],
+      [
+        "fr",
+        "louer la chambre %chambre% pour %nomClient% du %dateDebut% au %dateFin%"
+      ],
+      [
+        "fr",
+        "location de la chambre %chambre% pour le compte de %nomClient% du %dateDebut% au %dateFin%"
+      ],
+      [
+        "fr",
+        "je veux louer la chambre %chambre% du %dateDebut% au %dateFin% pour le compte de %nomClient%"
+      ],
+      [
+        "fr",
+        "location de la chambre %chambre% du %dateDebut% au %dateFin% pour le compte de %nomClient%"
+      ],
+      [
+        "fr",
+        "je veux louer la chambre %chambre% du %dateDebut% au %dateFin%"
+      ],
+      [
+        "fr",
+        "louer la chambre %chambre% du %dateDebut% au %dateFin%"
+      ],
+      [
+        "fr",
+        "location de la chambre %chambre%"
+      ],
+      [
+        "fr",
+        "Donne-moi les informations du client %nomClient%"
+      ],
+      [
+        "fr",
+        "informations du client %nomClient%"
+      ],
+      [
+        "fr",
+        "détails du client %nomClient%"
+      ],
+      [
+        "fr",
+        "informations concernant le client %nomClient%"
+      ],
+      [
+        "fr",
+        "détails concernant le client %nomClient%"
+      ],
+      [
+        "fr",
+        "informations sur le client %nomClient%"
+      ],
+      [
+        "fr",
+        "détails concernant %nomClient%"
+      ],
+      [
+        "fr",
+        "donne_moi des infos sur %nomClient%"
+      ],
+      [
+        "fr",
+        "informations sur %nomClient%"
+      ],
+      [
+        "fr",
+        "détails concernant %nomClient%"
+      ],
+      [
+        "fr",
+        "à propos de %nomClient%"
+      ],
+      [
+        "fr",
+        "quelles sont les réservations pour la chambre %chambre% ?"
+      ],
+      [
+        "fr",
+        "les réservations de la chambre %chambre%"
+      ],
+      [
+        "fr",
+        "réservations actuelles pour la chambre %chambre%"
+      ],
+      [
+        "fr",
+        "quelles sont les réservations en cours pour la chambre %chambre%?"
+      ],
+      [
+        "fr",
+        "quelles sont nos dépenses?"
+      ],
+      [
+        "fr",
+        "montre-moi nos dépenses"
+      ],
+      [
+        "fr",
+        "quel montant avons-nous dépensé"
+      ],
+      [
+        "fr",
+        "comment avons-nous dépensé le budget"
+      ],
+      [
+        "fr",
+        "comment se passe nos dépenses"
+      ],
+      [
+        "fr",
+        "le budget a été dépensé comment"
+      ],
+      [
+        "fr",
+        "comment se situe le budget"
+      ],
+      [
+        "fr",
+        "les réalisations de notre budget s'il vous plait"
+      ],
+      [
+        "fr",
+        "quelles sont les réalisations du budget"
+      ],
+      [
+        "fr",
+        "quelles sont les dépenses du budget"
+      ],
+      [
+        "fr",
+        "comment se situe le budget sur les réalisations"
+      ],
+      [
+        "fr",
+        "quel est l'itinéraire pour aller à l'hôtel ?"
+      ],
+      [
+        "fr",
+        "comment se rendre à l'hôtel ?"
+      ],
+      [
+        "fr",
+        "donne-moi l'itinéraire vers l'hôtel"
+      ],
+      [
+        "fr",
+        "comment aller à l'hôtel ?"
+      ],
+      [
+        "fr",
+        "quel chemin prendre pour aller à l'hôtel ?"
+      ],
+      [
+        "fr",
+        "montre-moi le chemin vers l'hôtel"
+      ],
+      [
+        "fr",
+        "comment arriver à l'hôtel ?"
+      ],
+      [
+        "fr",
+        "quel temps fait-il"
+      ],
+      [
+        "fr",
+        "il fait beau ?"
+      ],
+      [
+        "fr",
+        "donne-moi la météo"
+      ]
+    ]
+  },
+  "ner": {
+    "settings": {
+      "tag": "ner",
+      "entityPreffix": "%",
+      "entitySuffix": "%"
+    },
+    "rules": {}
+  },
+  "nlgManager": {
+    "settings": {
+      "tag": "nlg-manager"
+    },
+    "responses": {
+      "fr": {
+        "greetings.hello": [
+          {
+            "answer": "Bonjour !"
+          },
+          {
+            "answer": "Salut, comment puis-je t'aider ?"
+          },
+          {
+            "answer": "Hey !"
+          }
+        ],
+        "goodbye.bye": [
+          {
+            "answer": "Au revoir !"
+          },
+          {
+            "answer": "À bientôt !"
+          }
+        ],
+        "help.ask": [
+          {
+            "answer": "Comment puis-je vous aider ?"
+          },
+          {
+            "answer": "Que puis-je faire pour vous ?"
+          }
+        ],
+        "location.ask": [
+          {
+            "answer": "Pour louer, dites-moi quelle chambre et pour combien de temps."
+          },
+          {
+            "answer": "Vous pouvez louer en précisant la chambre et la durée souhaitée."
+          }
+        ],
+        "reservation.confirm": [
+          {
+            "answer": "Pour confirmer, allez vers réservation et payez la somme équivalente à une nuit."
+          },
+          {
+            "answer": "Veuillez fournir votre numéro de réservation et le montant pour une nuit pour confirmer."
+          }
+        ],
+        "reservation.create": [
+          {
+            "answer": "Je traite votre demande de réservation..."
+          },
+          {
+            "answer": "Réservation en cours de traitement..."
+          }
+        ],
+        "rent.ask": [
+          {
+            "answer": "Pour louer une chambre, dites-moi quelle chambre et pour combien de temps."
+          },
+          {
+            "answer": "Vous pouvez louer en précisant la chambre et la durée souhaitée."
+          }
+        ],
+        "rent.create": [
+          {
+            "answer": "Votre demande de location est en cours de traitement..."
+          },
+          {
+            "answer": "Location en cours de traitement..."
+          }
+        ],
+        "weather.ask": [
+          {
+            "answer": "Il fait beau aujourd'hui ☀️"
+          },
+          {
+            "answer": "Je pense qu'il va pleuvoir ☔"
+          }
+        ]
+      }
+    }
+  },
+  "actionManager": {
+    "settings": {
+      "tag": "action-manager"
+    },
+    "actions": {}
+  },
+  "slotManager": {
+    "room.details": {
+      "chambre": {
+        "intent": "room.details",
+        "entity": "chambre",
+        "mandatory": false,
+        "locales": {}
+      }
+    },
+    "reservation.create": {
+      "chambre": {
+        "intent": "reservation.create",
+        "entity": "chambre",
+        "mandatory": false,
+        "locales": {}
+      },
+      "dateDebut": {
+        "intent": "reservation.create",
+        "entity": "dateDebut",
+        "mandatory": false,
+        "locales": {}
+      },
+      "dateFin": {
+        "intent": "reservation.create",
+        "entity": "dateFin",
+        "mandatory": false,
+        "locales": {}
+      },
+      "nomClient": {
+        "intent": "reservation.create",
+        "entity": "nomClient",
+        "mandatory": false,
+        "locales": {}
+      }
+    },
+    "rent.create": {
+      "chambre": {
+        "intent": "rent.create",
+        "entity": "chambre",
+        "mandatory": false,
+        "locales": {}
+      },
+      "dateDebut": {
+        "intent": "rent.create",
+        "entity": "dateDebut",
+        "mandatory": false,
+        "locales": {}
+      },
+      "dateFin": {
+        "intent": "rent.create",
+        "entity": "dateFin",
+        "mandatory": false,
+        "locales": {}
+      },
+      "nomClient": {
+        "intent": "rent.create",
+        "entity": "nomClient",
+        "mandatory": false,
+        "locales": {}
+      }
+    },
+    "client.ask": {
+      "nomClient": {
+        "intent": "client.ask",
+        "entity": "nomClient",
+        "mandatory": false,
+        "locales": {}
+      }
+    },
+    "reservation.list": {
+      "chambre": {
+        "intent": "reservation.list",
+        "entity": "chambre",
+        "mandatory": false,
+        "locales": {}
+      }
+    }
+  }
+}

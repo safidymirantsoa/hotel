@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Carte Hôtel</title>
+</head>
+<body>
+    <div style="font-family:Arial,sans-serif;max-width:600px;margin:20px auto">
+        <h3 style="color:#d97706;margin:0 0 15px">📍 Hotel Belle Vue</h3>
+        
+        <div style="background:#fef3c7;border:1px solid #f59e0b;border-radius:8px;padding:15px;margin-bottom:15px">
+          <p><strong>🏙️ Ville:</strong> Antananarivo</p>
+          <p><strong>🗺️ Région:</strong> Analamanga</p>
+          <p><strong>🌍 Pays:</strong> Madagascar</p>
+          <p><strong>📍 Coordonnées:</strong> -18.879200, 47.510700</p>
+          <p><strong>📝 Description:</strong> Hotel avec vue panoramique sur la mer.</p>
+        </div>
+        
+        <div id="map-1" style="height:300px;border:2px solid #d97706;border-radius:8px;margin-bottom:15px"></div>
+        
+        <div style="background:#e0f2fe;border:1px solid #0288d1;border-radius:8px;padding:12px">
+          <strong>🧭 Navigation:</strong>
+          <p style="margin:5px 0">
+            • <a href="https://www.google.com/maps?q=-18.879200,47.510700" target="_blank">Google Maps</a><br>
+            • <a href="https://waze.com/ul?ll=-18.879200,47.510700" target="_blank">Waze</a>
+          </p>
+        </div>
+    </div>
+    <iframe 
+        src="https://www.youtube.com/embed/07_4a7_pq1Q"
+        width="100%" 
+        height="315"
+        style="border: none; border-radius: 8px;"
+        title="Vidéo YouTube"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+    <!-- Chargement de Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    
+    <script>
+        // Attendre que la page soit complètement chargée
+        document.addEventListener('DOMContentLoaded', function() {
+            const mapId = 'map-1';
+            const lat = -18.879200;
+            const lng = 47.510700;
+            const hotelName = 'Hotel Belle Vue';
+            const ville = 'Antananarivo';
+            const region = 'Analamanga';
+            const pays = 'Madagascar';
+            const description = 'Hotel avec vue panoramique sur la mer.';
+            
+            // Vérifier que Leaflet est chargé et que l'élément existe
+            function initMap() {
+                if (typeof L !== 'undefined' && document.getElementById(mapId)) {
+                    try {
+                        console.log('Initialisation de la carte...');
+                        
+                        // Créer la carte
+                        const map = L.map(mapId).setView([lat, lng], 15);
+                        
+                        // Ajouter les tuiles OpenStreetMap
+                        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                            attribution: '© OpenStreetMap contributors',
+                            maxZoom: 18
+                        }).addTo(map);
+                        
+                        // Ajouter le marqueur
+                        const marker = L.marker([lat, lng]).addTo(map);
+                        
+                        // Popup avec informations
+                        marker.bindPopup(`
+                            <div style="text-align:center;font-family:Arial,sans-serif">
+                                <h4 style="color:#d97706;margin:8px 0">${hotelName}</h4>
+                                <p style="margin:4px 0"><strong>${ville}</strong></p>
+                                <p style="margin:4px 0;color:#666">${region}, ${pays}</p>
+                                <p style="font-size:10px;color:#888;margin:8px 0">${description}</p>
+                                <p style="font-size:9px;color:#0066cc;font-family:monospace">
+                                    📍 ${lat.toFixed(4)}, ${lng.toFixed(4)}
+                                </p>
+                            </div>
+                        `).openPopup();
+                        
+                        // Ajouter un cercle autour de l'hôtel
+                        L.circle([lat, lng], {
+                            color: '#d97706',
+                            fillColor: '#fef3c7',
+                            fillOpacity: 0.3,
+                            radius: 200
+                        }).addTo(map);
+                        
+                        console.log('Carte créée avec succès !');
+                        
+                    } catch (error) {
+                        console.error('Erreur lors de la création de la carte:', error);
+                        document.getElementById(mapId).innerHTML = 
+                            '<p style="text-align:center;padding:50px;color:#666;font-family:Arial,sans-serif">❌ Erreur de chargement de la carte</p>';
+                    }
+                } else {
+                    console.error('Leaflet non disponible ou élément carte non trouvé');
+                    document.getElementById(mapId).innerHTML = 
+                        '<p style="text-align:center;padding:50px;color:#666;font-family:Arial,sans-serif">⏳ Chargement de la carte...</p>';
+                        
+                    // Réessayer après 1 seconde
+                    setTimeout(initMap, 1000);
+                }
+            }
+            
+            // Initialiser la carte
+            initMap();
+        });
+    </script>
+</body>
+</html>

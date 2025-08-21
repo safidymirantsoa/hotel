@@ -1,0 +1,176 @@
+[
+    {
+      "intent": "greetings.hello",
+      "utterances": ["bonjour", "salut", "hello", "hey", "ça va?","coucou", "hi", "what's up", "ça roule?", "comment tu vas?", "tu vas bien?", "J'espère que tu vas bien", "comment ça va?"],
+      "answers": ["Bonjour !", "Salut, comment puis-je t'aider ?", "Hey !"]
+    },
+    {
+      "intent": "goodbye.bye",
+      "utterances": ["au revoir", "bye", "à bientôt", "see you", "à la prochaine"],
+      "answers": ["Au revoir !", "À bientôt !"]
+    },
+    {
+      "intent": "help.ask",
+      "utterances": ["aide", "comment ça marche ?", "j'ai besoin d'aide", "aide-moi", "peux-tu m'aider ?", "j'ai besoin d'un coup de main", "un coup de main ne serait pas de refus"],
+      "answers": ["Comment puis-je vous aider ?", "Que puis-je faire pour vous ?"]
+    },
+    {
+      "intent": "location.ask",
+      "utterances": [
+            "Comment faire une location ?", 
+            "je veux louer une chambre", 
+            "comment se passe la location", 
+            "je veux prendre une chambre de location",
+            "comment je m'y prends pour louer une chambre",
+            "comment faire pour louer une chambre?",
+            "dis-moi c'est comment de faire une location de chambres dans l'hotel"
+                ],
+      "answers": ["Pour louer, dites-moi quelle chambre et pour combien de temps.", "Vous pouvez louer en précisant la chambre et la durée souhaitée."]
+    },  
+    {
+      "intent": "reservation.confirm",
+      "utterances": ["confirmer ma réservation", "je veux confirmer", "confirmation de réservation"],
+      "answers": ["Pour confirmer, allez vers réservation et payez la somme équivalente à une nuit.", "Veuillez fournir votre numéro de réservation et le montant pour une nuit pour confirmer."]
+    },
+    {
+      "intent": "place.ask",
+      "utterances": [ 
+        "comment décrirais-tu l'hotel", 
+        "comment est l'hotel?", 
+        "donne-moi des détails sur l'hotel", 
+        "parle-moi de l'hotel", 
+        "qu'est-ce que tu peux me dire sur l'hotel", 
+        "comment est l'hotel?", 
+        "quelles sont les caractéristiques de l'hotel?", 
+        "qu'est-ce qui rend cet hotel spécial?",
+        "décris l'hotel en quelques mots"
+      ]
+    },
+    {
+      "intent": "room.details",
+      "utterances": [
+        "quels sont les détails de la chambre %chambre% ?", 
+        "détails de la chambre %chambre%", 
+        "informations sur la chambre %chambre%", 
+        "détails pour la chambre %chambre%", 
+        "je veux plus de détails sur la chammbre %chambre%",
+        "détaille-moi la chambre ",
+        "décris la chambre en quelques mots",
+        "as-tu des informations sur la chambre %chambre%?",
+        "parle-moi de la chambre %chambre%",
+        "quelles sont les caractéristiques de la chambre %chambre% ?",
+        "comment est la chambre %chambre%?"
+      ]
+    },
+    {
+      "intent": "room.ask",
+      "utterances": ["quels sont les chambres de votre hotel?", "vos chambres ?", "détails des chambres", "concernant vos chambres"]
+    },
+    {
+      "intent": "reservation.create",
+      "utterances": [
+        "réservation chambre %chambre% du %dateDebut% au %dateFin% pour %nomClient%",
+        "je voudrais réserver la chambre %chambre% pour le %dateDebut% pour le compte de %nomClient%",
+        "réservation au nom de %nomClient% pour la chambre %chambre% %dateDebut% %dateFin%",
+        "faire une réservation chambre %chambre% pour %nomClient%",
+        "réserver du %dateDebut% au %dateFin% chambre %chambre%",
+        "réserver au nom de %nomClient% la chambre %chambre% du %dateDebut% au %dateFin%",
+        "réserver pour %nomClient% chambre %chambre% du %dateDebut% au %dateFin%",
+        "réserver la chambre %chambre% du %dateDebut% à %dateFin% pour %nomClient%",
+        "je voudrais réserver une chambre au nom de %nomClient% pour la chambre %chambre% du %dateDebut% à %dateFin%",
+        "réserver une chambre au nom de %nomClient% pour la chambre %chambre% du %dateDebut% à %dateFin%",
+        "je veux réserver la chambre %chambre% du %dateDebut% à %dateFin% pour %nomClient%"
+      ],
+      "answers": [
+        "Je traite votre demande de réservation...",
+        "Réservation en cours de traitement..."
+      ]
+    },
+    {
+      "intent": "rent.ask",
+      "utterances": [
+        "comment louer une chambre ?", "je veux louer une chambre", 
+        "comment se passe la location d'une chambre ?", 
+        "quelles sont les étapes pour la location d'une chambre?",
+        "comment faire pour louer une chambre ?",
+        "je veux prendre une chambre en location",
+        "comment louer une chambre dans votre hôtel ?",
+        "comment procéder pour louer une chambre ?",
+        "quelles sont les conditions pour louer une chambre ?"],
+      "answers": ["Pour louer une chambre, dites-moi quelle chambre et pour combien de temps.", "Vous pouvez louer en précisant la chambre et la durée souhaitée."]
+    },
+    {
+      "intent": "rent.create",
+      "utterances": [
+      "Je veux louer la chambre %chambre%  de %dateDebut% à %dateFin% pour %nomClient%", 
+      "louer la chambre %chambre% du %dateDebut% au %dateFin% pour %nomClient%", 
+      "location de la chambre %chambre% du %dateDebut% au %dateFin% pour %nomClient%", 
+      "je veux louer la chambre %chambre% pour le compte de %nomClient% du %dateDebut% au %dateFin%", 
+      "louer la chambre %chambre% pour %nomClient% du %dateDebut% au %dateFin%", 
+      "location de la chambre %chambre% pour le compte de %nomClient% du %dateDebut% au %dateFin%", 
+      "je veux louer la chambre %chambre% du %dateDebut% au %dateFin% pour le compte de %nomClient%", 
+      "location de la chambre %chambre% du %dateDebut% au %dateFin% pour le compte de %nomClient%", 
+      "je veux louer la chambre %chambre% du %dateDebut% au %dateFin%", 
+      "louer la chambre %chambre% du %dateDebut% au %dateFin%",
+      "location de la chambre %chambre%"
+      ],
+      "answers": ["Votre demande de location est en cours de traitement...", "Location en cours de traitement..."]
+    },
+    {
+      "intent": "client.ask",
+      "utterances": [
+        "Donne-moi les informations du client %nomClient%",
+        "informations du client %nomClient%",
+        "détails du client %nomClient%",
+        "informations concernant le client %nomClient%",
+        "détails concernant le client %nomClient%",
+        "informations sur le client %nomClient%",
+        "détails concernant %nomClient%",
+        "donne_moi des infos sur %nomClient%",
+        "informations sur %nomClient%",
+        "détails concernant %nomClient%",
+        "à propos de %nomClient%"
+      ]
+    },
+    {
+      "intent": "reservation.list",
+      "utterances": [
+        "quelles sont les réservations pour la chambre %chambre% ?", 
+        "les réservations de la chambre %chambre%", 
+        "réservations actuelles pour la chambre %chambre%",
+        "quelles sont les réservations en cours pour la chambre %chambre%?"
+      ]
+    },
+    {
+      "intent": "realisation.ask",
+      "utterances": [
+        "quelles sont nos dépenses?",
+        "montre-moi nos dépenses",
+        "quel montant avons-nous dépensé",
+        "comment avons-nous dépensé le budget",
+        "comment se passe nos dépenses",
+        "le budget a été dépensé comment",
+        "comment se situe le budget",
+        "les réalisations de notre budget s'il vous plait",
+        "quelles sont les réalisations du budget",
+        "quelles sont les dépenses du budget",
+        "comment se situe le budget sur les réalisations"]
+    },
+    {
+      "intent": "itinerary.ask",
+      "utterances": [
+        "quel est l'itinéraire pour aller à l'hôtel ?", 
+        "comment se rendre à l'hôtel ?", 
+        "donne-moi l'itinéraire vers l'hôtel", 
+        "comment aller à l'hôtel ?", 
+        "quel chemin prendre pour aller à l'hôtel ?",
+        "montre-moi le chemin vers l'hôtel",
+        "comment arriver à l'hôtel ?"
+      ]
+    },
+    {
+      "intent": "weather.ask",
+      "utterances": ["quel temps fait-il", "il fait beau ?", "donne-moi la météo"],
+      "answers": ["Il fait beau aujourd'hui ☀️", "Je pense qu'il va pleuvoir ☔"]
+    }
+  ]
